@@ -106,3 +106,7 @@ To report an error, [open an issue](../../issues/new) with a link to a source. Y
 Maintained by [RTC](https://robloxrtc.com), a Roblox news outlet. RTC is not affiliated with Roblox Corporation.
 
 Map shapes: [Natural Earth](https://www.naturalearthdata.com) and the [US Census Bureau](https://www.census.gov). Network tests: [OONI](https://ooni.org).
+
+## License
+
+The code is under the [MIT License](LICENSE). The data in [`data`](data) and the map image are under [CC BY 4.0](data/LICENSE). When you use them, credit RTC and link to [robloxrtc.com](https://robloxrtc.com). The RTC logo is not covered by either license.
