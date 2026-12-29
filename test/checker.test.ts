@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { test } from 'node:test';
 import { LookShape } from '../src/ask.ts';
 import { Claude, OutOfBudget, type Send } from '../src/claude.ts';
-import { config, load, STATUSES } from '../src/data.ts';
+import { config, load, store, STATUSES, type Place } from '../src/data.ts';
 import { verdicts } from '../src/network.ts';
 import { has } from '../src/pages.ts';
 import { publish } from '../src/publish.ts';
@@ -17,19 +17,23 @@ import { groups, queue } from '../src/turns.ts';
 
 const proof = (url: string, seen: Evidence['seen'] = 'found'): Evidence => ({ publisher: 'Paper', url, quote: 'The ministry has blocked Roblox.', published: null, seen });
 const found = (status: Found['status'], ...urls: string[]): Found => ({ status, since: 'Dec 2026', tag: 'Blocked', lead: 'It is blocked.', text: 'The ministry said so.', news: null, evidence: urls.map((u) => proof(u)) });
+/** Records of the tests' own: the real ones change every day. */
+const codes: { code: string; map: string; name: string }[] = JSON.parse(readFileSync('data/codes.json', 'utf8'));
+const record = (code: string, status: Place['status'] = 'blocked'): Place => { const { map, name } = codes.find((c) => c.code === code)!; return { code, map, name, status, tag: 'Test', date: 'Dec 2026', lead: 'It is a test.', sources: [{ name: 'Paper', url: 'https://paper.com' }], checked: '2026-12-29' }; };
 const empty = (): Result => ({ day: '2026-12-30', model: 'test', spent: 0, same: [], changes: [], unsure: [], failed: [] });
 
 test('every record is valid, and every code is known', () => {
-	const places = load(), codes: { code: string; map: string }[] = JSON.parse(readFileSync('data/codes.json', 'utf8'));
-	assert.ok(places.length >= 40);
+	const places = load();
+	assert.ok(places.length);
 	for (const p of places) assert.equal(codes.find((c) => c.code === p.code)?.map, p.map, p.name);
 	assert.equal(new Set(codes.map((c) => c.code)).size, codes.length);
 	for (const s of STATUSES) assert.ok(existsSync(`assets/${s}.svg`));
 });
 
-test('the README, the map and the big files have every record', () => {
+test('files the README names are there', () => {
 	const readme = readFileSync('README.md', 'utf8'), all = JSON.parse(readFileSync('data/all.json', 'utf8'));
-	for (const [, path] of readme.matchAll(/(?:\]\(|(?:src|srcset|href)=")((?:data|assets|config)[^)"]*)/g)) assert.ok(existsSync(path), path);
+	for (const [, path] of readme.matchAll(/(?:\]\(|(?:src|srcset|href)=")((?:data|assets|config)[^)"]*)/g)) // A record that was just taken out leaves the README with the next build.
+		if (!/^data\/(countries|states)\/./.test(path)) assert.ok(existsSync(path), path);
 	assert.ok(all.places.length);
 });
 
@@ -53,7 +57,7 @@ test('a change needs two looks that agree and sources that hold', () => {
 });
 
 test('findings are sorted into same, changed and unsure', () => {
-	const iraq = load().find((p) => p.code === 'IQ')!, r = empty();
+	const iraq = record('IQ'), r = empty();
 	finish(r, iraq, iraq, found('blocked', 'https://paper.com/1'), null);
 	assert.deepEqual(r.same, ['IQ']);
 	finish(r, iraq, iraq, found('blocked'), null);
@@ -83,7 +87,7 @@ test('network tests need enough of them, on more than one network', () => {
 });
 
 test('everyone gets a turn, and the odd ones do not block the queue', () => {
-	const places = load(), seen = { IQ: { verdict: 'open' as const, ok: 90, blocked: 0, networks: 5 } }, looked: Record<string, string> = {}, met = new Set<string>();
+	const places = ['IQ', ...codes.map((c) => c.code).filter((c) => c !== 'IQ')].slice(0, 49).map((c) => record(c)), seen = { IQ: { verdict: 'open' as const, ok: 90, blocked: 0, networks: 5 } }, looked: Record<string, string> = {}, met = new Set<string>();
 	for (let d = 0; d < 8; d++) {
 		const day = new Date(Date.UTC(2027, 0, 10 + d)).toISOString().slice(0, 10), now = queue(places, seen, looked, 8, day);
 		assert.equal(new Set(now.map((p) => p.code)).size, 8);
@@ -91,9 +95,9 @@ test('everyone gets a turn, and the odd ones do not block the queue', () => {
 		for (const p of now) { met.add(p.code); looked[p.code] = day; }
 	}
 	assert.equal(met.size, places.length);
-	const names: { code: string }[] = JSON.parse(readFileSync('data/codes.json', 'utf8')), all = new Set<string>();
-	for (let d = 0; d < 12; d++) for (const g of groups(names, places, {}, new Date(Date.UTC(2027, 0, 1 + d)).toISOString().slice(0, 10))) all.add(g.code);
-	assert.equal(all.size, names.length - places.length);
+	const all = new Set<string>();
+	for (let d = 0; d < 12; d++) for (const g of groups(codes, places, {}, new Date(Date.UTC(2027, 0, 1 + d)).toISOString().slice(0, 10))) all.add(g.code);
+	assert.equal(all.size, codes.length - places.length);
 });
 
 const usage = { input_tokens: 1000, output_tokens: 100, cache_creation_input_tokens: 0, cache_read_input_tokens: 0, server_tool_use: { web_search_requests: 2, web_fetch_requests: 0 } };
@@ -128,9 +132,12 @@ test('words from the web cannot do anything in an issue', () => {
 test('publishing: dates on main, one issue per place, one branch per change', () => {
 	const home = process.cwd(), dir = mkdtempSync(join(tmpdir(), 'ban-map-')), work = join(dir, 'work'), git = (...a: string[]) => execFileSync('git', a, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
 	mkdirSync(work);
-	for (const p of ['data', 'assets', 'README.md', 'config.json', '.gitattributes', '.gitignore']) cpSync(p, join(work, p), { recursive: true });
+	for (const p of ['data/codes.json', 'assets', 'README.md', 'config.json', '.gitattributes', '.gitignore']) cpSync(p, join(work, p), { recursive: true });
 	process.chdir(work);
 	try {
+		writeFileSync('data/looked.json', '{}');
+		for (const c of ['EG', 'IQ', 'OM', 'QA']) store(record(c));
+		store(record('US-TX', 'settled'));
 		git('init', '-q', '--bare', '-b', 'main', join(dir, 'origin'));
 		git('init', '-q', '-b', 'main'); git('config', 'user.name', 'bot'); git('config', 'user.email', 'bot@example.com'); git('remote', 'add', 'origin', join(dir, 'origin'));
 		git('add', '.'); git('commit', '-qm', 'Start'); git('push', '-q', 'origin', 'main');
