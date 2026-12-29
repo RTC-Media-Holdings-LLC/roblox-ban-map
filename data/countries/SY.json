@@ -1,0 +1,22 @@
+{
+	"code": "SY",
+	"map": "760",
+	"name": "Syria",
+	"status": "limited",
+	"tag": "Chat turned off",
+	"date": "Sep 2025",
+	"lead": "Roblox has turned off chat in Syria.",
+	"text": "Syria is one of 12 places in the Middle East where Roblox removed chat in September 2025, for players of every age.",
+	"end": "Getting on has been unreliable too. The group Unblock Syria says Roblox stopped opening in June and again in September 2026, and that it worked again on December 14. Nobody has said why.",
+	"sources": [
+		{
+			"name": "The National",
+			"url": "https://www.thenationalnews.com/news/uae/2025/09/04/uae-clamps-down-on-regulation-of-video-game-roblox/"
+		},
+		{
+			"name": "Unblock Syria",
+			"url": "https://unblocksyria.com/en/services/roblox"
+		}
+	],
+	"checked": "2026-12-29"
+}

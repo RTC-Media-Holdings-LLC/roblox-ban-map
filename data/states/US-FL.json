@@ -1,0 +1,18 @@
+{
+	"code": "US-FL",
+	"map": "US-12",
+	"name": "Florida",
+	"status": "sued",
+	"tag": "Lawsuit",
+	"date": "Dec 2025",
+	"lead": "Florida is suing Roblox.",
+	"text": "The Attorney General is alleging that Roblox deceived parents about how safe the platform is, while failing to keep children away from graphic adult content and predators.",
+	"end": "The state says Roblox did not use tools it already had, such as checking ages or asking for a parent’s consent at signup. It is seeking civil penalties and stronger protections.",
+	"sources": [
+		{
+			"name": "Florida Attorney General",
+			"url": "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-sues-roblox-misrepresenting-platforms-safety"
+		}
+	],
+	"checked": "2026-12-29"
+}

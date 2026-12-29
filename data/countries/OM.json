@@ -1,0 +1,27 @@
+{
+	"code": "OM",
+	"map": "512",
+	"name": "Oman",
+	"status": "blocked",
+	"tag": "Blocked",
+	"date": "Jun 2025",
+	"lead": "Oman has banned Roblox.",
+	"text": "The country’s telecom regulator told the newspaper Atheer that the platform is “officially banned”.",
+	"points": {
+		"title": "Concerns raised in the report include:",
+		"items": [
+			"Inappropriate content",
+			"Harassment and exploitation of minors",
+			"Addiction",
+			"Open in-game purchases"
+		]
+	},
+	"end": "The same report found that some players in Oman could still get on.",
+	"sources": [
+		{
+			"name": "Atheer (Arabic)",
+			"url": "https://www.atheer.om//2025/06/03/090031"
+		}
+	],
+	"checked": "2026-12-29"
+}

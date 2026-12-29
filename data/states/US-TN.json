@@ -1,0 +1,18 @@
+{
+	"code": "US-TN",
+	"map": "US-47",
+	"name": "Tennessee",
+	"status": "sued",
+	"tag": "Lawsuit",
+	"date": "Dec 2025",
+	"lead": "Tennessee is suing Roblox.",
+	"text": "The Attorney General is alleging that Roblox lures children into a place it knows is dangerous but promises is safe, and compared the platform to “a creepy cargo van lingering at the edge of a playground”.",
+	"end": "In September 2026, a court refused to throw out the case. Roblox had argued that Section 230 and the First Amendment protected it.",
+	"sources": [
+		{
+			"name": "Tennessee Attorney General",
+			"url": "https://www.tn.gov/attorneygeneral/news/2025/12/18/pr25-60.html"
+		}
+	],
+	"checked": "2026-12-29"
+}

@@ -1,0 +1,25 @@
+{
+	"code": "US-OK",
+	"map": "US-40",
+	"name": "Oklahoma",
+	"status": "sued",
+	"tag": "Lawsuit",
+	"date": "May 2026",
+	"lead": "Oklahoma is suing Roblox.",
+	"text": "The Attorney General is alleging that Roblox put profit over child safety and was not honest with parents about the risks.",
+	"points": {
+		"title": "The lawsuit alleges:",
+		"items": [
+			"Children as young as five could make accounts and message strangers without a parent knowing",
+			"Adults could pose as children and easily get around bans",
+			"Employees felt pressure to avoid safety changes that could lower engagement"
+		]
+	},
+	"sources": [
+		{
+			"name": "Oklahoma Attorney General",
+			"url": "https://oklahoma.gov/oag/news/newsroom/2026/may/drummond-files-lawsuit-against-roblox-for-endangering-children-and-deceiving-parents.html"
+		}
+	],
+	"checked": "2026-12-29"
+}

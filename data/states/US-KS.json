@@ -1,0 +1,27 @@
+{
+	"code": "US-KS",
+	"map": "US-20",
+	"name": "Kansas",
+	"status": "settled",
+	"tag": "$10.3M settlement",
+	"date": "Sep 2026",
+	"lead": "Roblox has agreed to a $10.3 million settlement with Kansas.",
+	"text": "It will pay the state $9.8 million over three years and spend $500,000 on an online safety campaign.",
+	"points": {
+		"title": "The settlement requires:",
+		"items": [
+			"Age checks for all users",
+			"Chat limited to similar age groups by default for users under 18",
+			"Parental approval for users under 16 to send or receive Robux",
+			"A specialist in Kansas to work with law enforcement"
+		]
+	},
+	"end": "Roblox would owe another $10 million if it breaks the agreement.",
+	"sources": [
+		{
+			"name": "Kansas Attorney General",
+			"url": "https://www.ag.ks.gov/Home/Components/News/News/365/1292"
+		}
+	],
+	"checked": "2026-12-29"
+}

@@ -1,0 +1,18 @@
+{
+	"code": "JO",
+	"map": "400",
+	"name": "Jordan",
+	"status": "limited",
+	"tag": "Chat turned off",
+	"date": "Sep 2025",
+	"lead": "Roblox has removed chat in Jordan.",
+	"text": "The telecom regulator reached an agreement with Roblox to remove chat rooms and offensive content for players in the country. It called this “better than a full block”.",
+	"end": "Roblox had been reported as blocked in Jordan since 2020. The regulator says it will go back to Roblox if offensive content still appears.",
+	"sources": [
+		{
+			"name": "Ammon News (Arabic)",
+			"url": "https://www.ammonnews.net/article/947641"
+		}
+	],
+	"checked": "2026-12-29"
+}

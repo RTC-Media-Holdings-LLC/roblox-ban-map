@@ -1,0 +1,22 @@
+{
+	"code": "US-LA",
+	"map": "US-22",
+	"name": "Louisiana",
+	"status": "sued",
+	"tag": "Lawsuit",
+	"date": "Aug 2025",
+	"lead": "Louisiana was the first state to sue Roblox.",
+	"text": "The Attorney General is alleging that Roblox designed a platform with no age verification, where adults can pose as children and children can get past the controls meant for them.",
+	"end": "The lawsuit names explicit games that were on the platform, including “Escape to Epstein Island” and “Diddy Party”. In August 2026, a judge dismissed some of the claims but let the one on unfair trade practices go ahead. Roblox has asked a higher court to look at it.",
+	"sources": [
+		{
+			"name": "NBC News",
+			"url": "https://www.nbcnews.com/tech/tech-news/louisiana-attorney-general-sues-roblox-calling-platform-perfect-place-rcna225144"
+		},
+		{
+			"name": "Roblox 10-Q, September 2026",
+			"url": "https://www.sec.gov/Archives/edgar/data/1315098/000162828026068253/rblx-20260930.htm"
+		}
+	],
+	"checked": "2026-12-29"
+}

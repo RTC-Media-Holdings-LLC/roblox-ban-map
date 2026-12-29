@@ -1,0 +1,18 @@
+{
+	"code": "US-AZ",
+	"map": "US-04",
+	"name": "Arizona",
+	"status": "review",
+	"tag": "Investigation",
+	"date": "Oct 2026",
+	"lead": "Arizona is taking Roblox to court over missing records.",
+	"text": "The Attorney General is investigating whether Roblox lacks “basic precautions” against violence, exploitation and content that is not suitable for children.",
+	"end": "The state says it asked for information repeatedly this year and never got complete answers. It wants a judge to order Roblox to hand it over, or hold the company in contempt.",
+	"sources": [
+		{
+			"name": "KJZZ",
+			"url": "https://www.kjzz.org/business/2026-10-16/mayes-asks-court-to-compel-roblox-to-produce-data-related-to-child-safety-investigation"
+		}
+	],
+	"checked": "2026-12-29"
+}

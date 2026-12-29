@@ -1,0 +1,22 @@
+{
+	"code": "SA",
+	"map": "682",
+	"name": "Saudi Arabia",
+	"status": "limited",
+	"tag": "Chat turned off",
+	"date": "Sep 2025",
+	"lead": "Roblox has turned off chat in Saudi Arabia.",
+	"text": "Text and voice chat went off for everyone in the country, in coordination with the media regulator. It was announced as a temporary step to protect children.",
+	"end": "Chat was still off in June 2026, when Roblox said its moderation in Arabic has to get better first. The game itself is not blocked.",
+	"sources": [
+		{
+			"name": "Gulf News",
+			"url": "https://gulfnews.com/world/gulf/saudi/roblox-halts-chat-features-in-saudi-arabia-to-boost-child-safety-1.500256843"
+		},
+		{
+			"name": "PocketGamer.biz",
+			"url": "https://www.pocketgamer.biz/chat-will-remain-off-in-the-majority-of-the-middle-east-until-arabic-moderation-matures/"
+		}
+	],
+	"checked": "2026-12-29"
+}

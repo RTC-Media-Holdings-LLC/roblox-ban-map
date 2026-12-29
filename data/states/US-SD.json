@@ -1,0 +1,26 @@
+{
+	"code": "US-SD",
+	"map": "US-46",
+	"name": "South Dakota",
+	"status": "settled",
+	"tag": "$8.6M settlement",
+	"date": "Jul 2026",
+	"lead": "Roblox has agreed to pay South Dakota at least $8.6 million.",
+	"text": "The money will be paid by July 2030. It goes to a task force on crimes against children, the Department of Education and consumer protection.",
+	"points": {
+		"title": "The settlement requires:",
+		"items": [
+			"Age verification for all users, with a face scan or government ID",
+			"Tools for parents to block games and view chats",
+			"Tighter restrictions on chat"
+		]
+	},
+	"end": "The state can receive more if other states reach better deals.",
+	"sources": [
+		{
+			"name": "South Dakota Public Broadcasting",
+			"url": "https://www.sdpb.org/crime-courts/2026-07-13/roblox-settlement-yields-tighter-restrictions-over-8-million-for-south-dakota"
+		}
+	],
+	"checked": "2026-12-29"
+}

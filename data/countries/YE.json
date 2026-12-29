@@ -1,0 +1,22 @@
+{
+	"code": "YE",
+	"map": "887",
+	"name": "Yemen",
+	"status": "limited",
+	"tag": "Chat turned off",
+	"date": "Sep 2025",
+	"lead": "Roblox has turned off chat in Yemen.",
+	"text": "Yemen is one of 12 places in the Middle East where Roblox removed chat in September 2025, for players of every age.",
+	"end": "We found no announcement of a full ban. In June 2026, Roblox said chat would stay off in most of the region until its moderation in Arabic is better.",
+	"sources": [
+		{
+			"name": "The National",
+			"url": "https://www.thenationalnews.com/news/uae/2025/09/04/uae-clamps-down-on-regulation-of-video-game-roblox/"
+		},
+		{
+			"name": "PocketGamer.biz",
+			"url": "https://www.pocketgamer.biz/chat-will-remain-off-in-the-majority-of-the-middle-east-until-arabic-moderation-matures/"
+		}
+	],
+	"checked": "2026-12-29"
+}

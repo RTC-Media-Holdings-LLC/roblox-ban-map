@@ -1,0 +1,18 @@
+{
+	"code": "ID",
+	"map": "360",
+	"name": "Indonesia",
+	"status": "limited",
+	"tag": "Limits under 16",
+	"date": "Mar 2026",
+	"lead": "Indonesia is restricting Roblox for anyone under 16.",
+	"text": "The government announced that accounts belonging to under-16s on “high risk” platforms would be deactivated from March 28. YouTube, TikTok, Instagram and X are also on the list.",
+	"end": "The communications minister cited pornography, cyberbullying, scams and addiction. Roblox has since introduced separate accounts for children.",
+	"sources": [
+		{
+			"name": "BBC",
+			"url": "https://www.bbc.co.uk/news/articles/cvg50168ddgo"
+		}
+	],
+	"checked": "2026-12-29"
+}

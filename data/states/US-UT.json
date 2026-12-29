@@ -1,0 +1,18 @@
+{
+	"code": "US-UT",
+	"map": "US-49",
+	"name": "Utah",
+	"status": "sued",
+	"tag": "Lawsuit with the FTC",
+	"date": "Dec 2026",
+	"lead": "Utah is suing Roblox alongside the FTC and Pennsylvania.",
+	"text": "The lawsuit was filed in federal court in Salt Lake City and also names Roblox’s CEO, David Baszucki.",
+	"end": "It alleges that children could share home addresses and phone numbers in public chats without a parent’s consent. The Attorney General said Roblox told parents its playground was safe, “then left the gates wide open to predators”.",
+	"sources": [
+		{
+			"name": "The Salt Lake Tribune",
+			"url": "https://www.sltrib.com/news/politics/2026/12/22/utah-sues-roblox/"
+		}
+	],
+	"checked": "2026-12-29"
+}

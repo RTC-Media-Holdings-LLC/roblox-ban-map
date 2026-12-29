@@ -1,0 +1,26 @@
+{
+	"code": "US-SC",
+	"map": "US-45",
+	"name": "South Carolina",
+	"status": "review",
+	"tag": "Investigation",
+	"date": "Dec 2025",
+	"lead": "South Carolina is investigating Roblox.",
+	"text": "The Attorney General says Roblox deserves to be held accountable if it is deceiving parents about its safety.",
+	"points": {
+		"title": "The state is asking for:",
+		"items": [
+			"The number of minors in South Carolina who use Roblox",
+			"How content is moderated",
+			"Whether advertisers can target minors"
+		]
+	},
+	"end": "It is also looking at possible violations of the state’s law on money services.",
+	"sources": [
+		{
+			"name": "South Carolina Attorney General",
+			"url": "https://www.scag.gov/about-the-office/news/attorney-general-alan-wilson-announces-investigation-into-roblox-corporation/"
+		}
+	],
+	"checked": "2026-12-29"
+}

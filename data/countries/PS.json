@@ -1,0 +1,18 @@
+{
+	"code": "PS",
+	"map": "275",
+	"name": "Palestine",
+	"status": "blocked",
+	"tag": "Blocked",
+	"date": "Nov 2025",
+	"lead": "Palestine has banned Roblox.",
+	"text": "The Ministry of Communications and Digital Economy announced a complete ban after finding “immoral content” and dangerous behavior on the platform.",
+	"end": "It says open interaction between users leaves children vulnerable to harassment and content that is not suitable for their age. The ministry said it would work with internet providers to enforce the ban.",
+	"sources": [
+		{
+			"name": "Sada News",
+			"url": "https://www.sadanews.ps/en/business/250466.html"
+		}
+	],
+	"checked": "2026-12-29"
+}

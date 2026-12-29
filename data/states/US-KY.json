@@ -1,0 +1,26 @@
+{
+	"code": "US-KY",
+	"map": "US-21",
+	"name": "Kentucky",
+	"status": "sued",
+	"tag": "Lawsuit",
+	"date": "Oct 2025",
+	"lead": "Kentucky is suing Roblox.",
+	"text": "The Attorney General called Roblox the “website of choice for child predators”.",
+	"points": {
+		"title": "The lawsuit alleges Roblox:",
+		"items": [
+			"Became a place for predators to target and groom children",
+			"Deliberately failed to put effective safety measures in place",
+			"Knowingly failed to tell parents about the dangers"
+		]
+	},
+	"end": "It also cites “assassination simulators” that appeared after the killing of Charlie Kirk. The state is seeking up to $2,000 for each willful violation.",
+	"sources": [
+		{
+			"name": "Kentucky Attorney General",
+			"url": "https://www.kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&prId=1832"
+		}
+	],
+	"checked": "2026-12-29"
+}

@@ -1,0 +1,18 @@
+{
+	"code": "PH",
+	"map": "608",
+	"name": "Philippines",
+	"status": "review",
+	"tag": "Ban proposed",
+	"date": "Aug 2026",
+	"lead": "The Philippines’ interior secretary is calling for a total ban on Roblox.",
+	"text": "Jonvic Remulla made the call after a fatal shooting at a school in Zamboanga City, saying footage of the attack looked like a video game and that Roblox has a link to the dark web.",
+	"end": "No ban is in place. Roblox has said its filters, age checks and moderation protect players in the country.",
+	"sources": [
+		{
+			"name": "GMA News",
+			"url": "https://www.gmanetwork.com/news/topstories/nation/999258/roblox-ban-remulla-ateneo-de-zamboanga-shooting/story/"
+		}
+	],
+	"checked": "2026-12-29"
+}

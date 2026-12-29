@@ -1,0 +1,18 @@
+{
+	"code": "EG",
+	"map": "818",
+	"name": "Egypt",
+	"status": "blocked",
+	"tag": "Blocked",
+	"date": "Feb 2026",
+	"lead": "Egypt has banned Roblox.",
+	"text": "The Supreme Council for Media Regulation started the block on February 4 over concerns about violent content. Every internet provider in the country has to enforce it.",
+	"end": "The council says the ban is part of a wider effort to stop the promotion of “outlaw culture” to young people.",
+	"sources": [
+		{
+			"name": "Egypt Today",
+			"url": "https://www.egypttoday.com/Article/1/144873/Roblox-banned-in-Egypt-amid-concerns-over-%E2%80%98violent-content%E2%80%99"
+		}
+	],
+	"checked": "2026-12-29"
+}

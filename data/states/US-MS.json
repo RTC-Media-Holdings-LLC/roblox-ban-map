@@ -1,0 +1,28 @@
+{
+	"code": "US-MS",
+	"map": "US-28",
+	"name": "Mississippi",
+	"status": "settled",
+	"tag": "$9M settlement",
+	"date": "Jun 2026",
+	"lead": "Roblox has reached a settlement with Mississippi.",
+	"text": "It includes $9 million for digital literacy and parent education.",
+	"points": {
+		"title": "The settlement requires:",
+		"items": [
+			"Age verification and parental consent",
+			"No contact between adults and minors",
+			"No notifications at night",
+			"No personalized ads for minors without a parent’s consent",
+			"A liaison in the state for law enforcement"
+		]
+	},
+	"end": "Another $5 million is there to make sure Roblox complies.",
+	"sources": [
+		{
+			"name": "WLOX",
+			"url": "https://www.wlox.com/2026/06/22/ms-attorney-general-reaches-agreement-with-roblox-ongoing-effort-protect-children-online/"
+		}
+	],
+	"checked": "2026-12-29"
+}

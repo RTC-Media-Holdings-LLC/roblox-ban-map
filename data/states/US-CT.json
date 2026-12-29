@@ -1,0 +1,26 @@
+{
+	"code": "US-CT",
+	"map": "US-09",
+	"name": "Connecticut",
+	"status": "review",
+	"tag": "Investigation",
+	"date": "May 2026",
+	"lead": "Connecticut is investigating Roblox.",
+	"text": "The Attorney General wants to know what Roblox knew about child exploitation on its platform and how it profited.",
+	"points": {
+		"title": "The state is asking for records on:",
+		"items": [
+			"The age of its users in Connecticut, and the money made from them",
+			"A game that recreated the Sandy Hook school shooting",
+			"The ban of Schlep, a self-described predator hunter",
+			"The experts Roblox says it consulted on safety"
+		]
+	},
+	"sources": [
+		{
+			"name": "Connecticut Attorney General",
+			"url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-investigation-into-roblox-over-harm-to-children"
+		}
+	],
+	"checked": "2026-12-29"
+}

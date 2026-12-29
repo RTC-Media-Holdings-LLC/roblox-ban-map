@@ -1,0 +1,22 @@
+{
+	"code": "RU",
+	"map": "643",
+	"name": "Russia",
+	"status": "limited",
+	"tag": "Ban lifted, no chat",
+	"date": "Jun 2026",
+	"lead": "Russia has lifted its ban on Roblox, but chat is still off.",
+	"text": "The platform was blocked in December 2025. The regulator cited extremist content, calls to violence and LGBT “propaganda”.",
+	"end": "The Ministry of Digital Development says Roblox now complies with the country’s safety law. Players in Russia see “Chat is unavailable in your region”, and no date has been given for its return.",
+	"sources": [
+		{
+			"name": "Meduza (Russian)",
+			"url": "https://meduza.io/news/2026/06/11/roblox-snova-v-rossii-no-est-nyuans-tam-otklyuchili-chaty"
+		},
+		{
+			"name": "RIA Novosti (Russian)",
+			"url": "https://ria.ru/20260610/roblox-2098233747.html"
+		}
+	],
+	"checked": "2026-12-29"
+}

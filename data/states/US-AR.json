@@ -1,0 +1,26 @@
+{
+	"code": "US-AR",
+	"map": "US-05",
+	"name": "Arkansas",
+	"status": "sued",
+	"tag": "Lawsuit",
+	"date": "Jun 2026",
+	"lead": "Arkansas is suing Roblox and Discord.",
+	"text": "The Attorney General is alleging that predators meet children on Roblox, then move them to Discord, and that both companies knew.",
+	"points": {
+		"title": "The lawsuit alleges Roblox:",
+		"items": [
+			"Held back age verification technology it already had",
+			"Rejected employee proposals to warn children about grooming, because warnings would lower engagement",
+			"Told parents it was the “#1 safe gaming site for kids”"
+		]
+	},
+	"end": "The state wants damages and the profits both companies made from Arkansas consumers.",
+	"sources": [
+		{
+			"name": "Arkansas Attorney General",
+			"url": "https://arkansasag.gov/news-release/attorney-general-griffin-sues-roblox-and-discord-for-knowingly-profiting-from-putting-children-at-risk/"
+		}
+	],
+	"checked": "2026-12-29"
+}

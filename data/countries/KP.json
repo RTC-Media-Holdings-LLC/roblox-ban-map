@@ -1,0 +1,17 @@
+{
+	"code": "KP",
+	"map": "408",
+	"name": "North Korea",
+	"status": "blocked",
+	"tag": "Blocked",
+	"date": "No specific ban",
+	"lead": "Roblox can’t be reached from North Korea.",
+	"text": "There is no ban aimed at Roblox. The state blocks nearly every foreign website, so the platform is unavailable along with the rest of the internet.",
+	"sources": [
+		{
+			"name": "Wikipedia",
+			"url": "https://en.wikipedia.org/wiki/Censorship_of_Roblox"
+		}
+	],
+	"checked": "2026-12-29"
+}

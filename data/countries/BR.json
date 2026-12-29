@@ -1,0 +1,18 @@
+{
+	"code": "BR",
+	"map": "076",
+	"name": "Brazil",
+	"status": "limited",
+	"tag": "Rated 16+",
+	"date": "Apr 2026",
+	"lead": "Brazil has rated Roblox 16+.",
+	"text": "The government raised the rating under ECA Digital, the country’s new child safety law. Fortnite and Free Fire received the same one.",
+	"end": "The decision was based on features that keep players engaged without a break and on algorithms that recommend content. Roblox is not banned.",
+	"sources": [
+		{
+			"name": "Government of Brazil (Portuguese)",
+			"url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/04/eca-digital-classificacao-indicativa-de-16-redes-sociais-e-jogos-eletronicos-e-atualizada"
+		}
+	],
+	"checked": "2026-12-29"
+}

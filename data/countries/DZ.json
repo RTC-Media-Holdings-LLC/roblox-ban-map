@@ -1,0 +1,18 @@
+{
+	"code": "DZ",
+	"map": "012",
+	"name": "Algeria",
+	"status": "limited",
+	"tag": "Ban lifted, no chat",
+	"date": "Oct 2026",
+	"lead": "Algeria has lifted its ban on Roblox, but chat is still off.",
+	"text": "The platform was blocked in September 2025. It returned after Roblox added age estimation and expanded its parental controls.",
+	"end": "Chat stays off for everyone in Algeria until Roblox has better moderation in Arabic. Both sides also reached an early agreement to train Algerian developers.",
+	"sources": [
+		{
+			"name": "PocketGamer.biz",
+			"url": "https://www.pocketgamer.biz/algeria-lifts-ban-on-roblox-as-it-pens-new-partnership-to-train-local-game-developers/"
+		}
+	],
+	"checked": "2026-12-29"
+}

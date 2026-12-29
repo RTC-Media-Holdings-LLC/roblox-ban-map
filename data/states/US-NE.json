@@ -1,0 +1,25 @@
+{
+	"code": "US-NE",
+	"map": "US-31",
+	"name": "Nebraska",
+	"status": "sued",
+	"tag": "Lawsuit",
+	"date": "Mar 2026",
+	"lead": "Nebraska is suing Roblox.",
+	"text": "The Attorney General is alleging that Roblox knew children were being exploited on its platform while it told parents it was safe.",
+	"points": {
+		"title": "The lawsuit alleges Roblox allows:",
+		"items": [
+			"Direct contact between minors and adult predators",
+			"Explicit and violent content that children as young as six can access",
+			"Parental controls that are difficult to use and easy to bypass"
+		]
+	},
+	"sources": [
+		{
+			"name": "Nebraska Attorney General",
+			"url": "https://ago.nebraska.gov/nebraska-attorney-general-hilgers-files-lawsuit-against-roblox-enabling-child-exploitation-and"
+		}
+	],
+	"checked": "2026-12-29"
+}

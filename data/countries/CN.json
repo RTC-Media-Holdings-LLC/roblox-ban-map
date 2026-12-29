@@ -1,0 +1,18 @@
+{
+	"code": "CN",
+	"map": "156",
+	"name": "China",
+	"status": "blocked",
+	"tag": "Not available",
+	"date": "Dec 2021",
+	"lead": "Roblox is not available in China.",
+	"text": "The separate Chinese version, LuoBuLeSi, was made with Tencent. It closed in December 2021, five months after it launched on iOS and Android, and has not come back.",
+	"end": "At the time, Roblox said “transitory actions” were needed to build the next version. Some players in China use a VPN to reach the global one.",
+	"sources": [
+		{
+			"name": "TechCrunch",
+			"url": "https://techcrunch.com/2022/01/06/roblox-transition-china-luobulesi-tencent/"
+		}
+	],
+	"checked": "2026-12-29"
+}

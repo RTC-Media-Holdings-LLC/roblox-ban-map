@@ -1,0 +1,26 @@
+{
+	"code": "US-NH",
+	"map": "US-33",
+	"name": "New Hampshire",
+	"status": "sued",
+	"tag": "Lawsuit",
+	"date": "Nov 2026",
+	"lead": "New Hampshire is suing Roblox.",
+	"text": "The state is alleging Roblox’s design allows communication between “adult strangers” and children, with ineffective chat filters and moderation.",
+	"points": {
+		"title": "The lawsuit also alleges:",
+		"items": [
+			"Roblox prioritized growth over safety, and knew about predators",
+			"Its design lets explicit content spread, such as condos",
+			"Virtual avatars and Robux can be “used as tools of exploitation”"
+		]
+	},
+	"end": "The state is seeking $10,000 for each violation. Roblox rejects the allegations.",
+	"sources": [
+		{
+			"name": "New Hampshire Department of Justice",
+			"url": "https://www.doj.nh.gov/news-and-media/attorney-general-formella-sues-roblox-deceptively-marketing-itself-safe-platform"
+		}
+	],
+	"checked": "2026-12-29"
+}

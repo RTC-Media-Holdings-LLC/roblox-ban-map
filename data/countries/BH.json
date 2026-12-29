@@ -1,0 +1,18 @@
+{
+	"code": "BH",
+	"map": "048",
+	"name": "Bahrain",
+	"status": "limited",
+	"tag": "Chat off, ban proposed",
+	"date": "May 2026",
+	"lead": "Chat is off in Bahrain, and parliament has been asked to ban Roblox completely.",
+	"text": "A committee in parliament approved a proposal to block the game and remove it from app stores. The MP behind it cited contact between minors and strangers, unsuitable content and addiction.",
+	"end": "The telecom regulator says text and voice chat are already gone, and warned that a full block could push children towards VPNs and riskier websites.",
+	"sources": [
+		{
+			"name": "The Daily Tribune",
+			"url": "https://www.newsofbahrain.com/bahrain/133569.html"
+		}
+	],
+	"checked": "2026-12-29"
+}

@@ -1,0 +1,27 @@
+{
+	"code": "AU",
+	"map": "036",
+	"name": "Australia",
+	"status": "settled",
+	"tag": "Binding promise",
+	"date": "Aug 2026",
+	"lead": "Roblox has made a legally binding promise to Australia’s online safety regulator.",
+	"text": "Tests by eSafety found that adults could still send connection requests to children without a parent’s consent.",
+	"points": {
+		"title": "Roblox agreed to:",
+		"items": [
+			"Stop adults from contacting children they don’t know without a parent’s consent",
+			"Make children’s accounts private by default",
+			"Tell users the outcome of their reports",
+			"Bring in an independent auditor"
+		]
+	},
+	"end": "Roblox had three months to make the changes, and eSafety can go to court if it breaks the agreement. Roblox believes it was already following the law.",
+	"sources": [
+		{
+			"name": "eSafety Commissioner",
+			"url": "https://www.esafety.gov.au/newsroom/media-releases/esafety-secures-court-enforceable-undertaking-from-roblox-to-do-more-to-protect-australian-kids-from-grooming-and-sexual-exploitation"
+		}
+	],
+	"checked": "2026-12-29"
+}

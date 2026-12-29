@@ -1,0 +1,27 @@
+{
+	"code": "US-WV",
+	"map": "US-54",
+	"name": "West Virginia",
+	"status": "settled",
+	"tag": "$11.08M settlement",
+	"date": "Apr 2026",
+	"lead": "Roblox has agreed to pay West Virginia $11.08 million.",
+	"text": "A state investigation found that Roblox’s design exposed children to predators, grooming, and sexual and violent content.",
+	"points": {
+		"title": "The settlement requires:",
+		"items": [
+			"Age verification for chat",
+			"No contact between adults and users under 16, unless they are Trusted Friends",
+			"An alert the first time a minor enters a private chat",
+			"$1.5 million for a public safety campaign across 3 years",
+			"A safety specialist in the state to train and work with law enforcement"
+		]
+	},
+	"sources": [
+		{
+			"name": "West Virginia Attorney General",
+			"url": "https://ago.wv.gov/article/west-virginia-reaches-11-million-settlement-roblox-prompts-major-child-safety-overhaul"
+		}
+	],
+	"checked": "2026-12-29"
+}

@@ -1,0 +1,26 @@
+{
+	"code": "KW",
+	"map": "414",
+	"name": "Kuwait",
+	"status": "limited",
+	"tag": "Ban lifted, no chat",
+	"date": "Oct 2025",
+	"lead": "Kuwait has lifted its ban on Roblox, but chat stays off.",
+	"text": "The platform was blocked in August 2025 over its impact on children, and came back at the end of October.",
+	"points": {
+		"title": "To return, Roblox reportedly agreed to:",
+		"items": [
+			"Turn off in-game chat completely",
+			"Remove content and words that go against Kuwaiti customs and values",
+			"Add more safety features and parental controls"
+		]
+	},
+	"end": "The regulator will keep checking the game for new violations.",
+	"sources": [
+		{
+			"name": "Arab Times",
+			"url": "https://www.arabtimesonline.com/news/roblox-returns-to-kuwait-with-new-rules-for-kids-safety/"
+		}
+	],
+	"checked": "2026-12-29"
+}

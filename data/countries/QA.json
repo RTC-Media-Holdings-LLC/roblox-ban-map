@@ -1,0 +1,18 @@
+{
+	"code": "QA",
+	"map": "634",
+	"name": "Qatar",
+	"status": "blocked",
+	"tag": "Blocked",
+	"date": "Aug 2025",
+	"lead": "Qatar has blocked Roblox.",
+	"text": "Players were stopped at the home screen with a “No Network” message in August 2025, after a wave of posts calling on the government to act over child safety. The website stopped loading too.",
+	"end": "The government had not issued a statement confirming the ban when it was reported.",
+	"sources": [
+		{
+			"name": "Gulf News",
+			"url": "https://gulfnews.com/world/gulf/qatar/qatar-blocks-popular-online-game-roblox-amid-child-safety-concerns-1.500232420"
+		}
+	],
+	"checked": "2026-12-29"
+}

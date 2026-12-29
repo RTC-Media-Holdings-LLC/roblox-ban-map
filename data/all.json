@@ -1,0 +1,1106 @@
+{
+	"checked": "2026-12-29",
+	"places": [
+		{
+			"code": "CN",
+			"map": "156",
+			"name": "China",
+			"status": "blocked",
+			"tag": "Not available",
+			"date": "Dec 2021",
+			"lead": "Roblox is not available in China.",
+			"text": "The separate Chinese version, LuoBuLeSi, was made with Tencent. It closed in December 2021, five months after it launched on iOS and Android, and has not come back.",
+			"end": "At the time, Roblox said “transitory actions” were needed to build the next version. Some players in China use a VPN to reach the global one.",
+			"sources": [
+				{
+					"name": "TechCrunch",
+					"url": "https://techcrunch.com/2022/01/06/roblox-transition-china-luobulesi-tencent/"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "EG",
+			"map": "818",
+			"name": "Egypt",
+			"status": "blocked",
+			"tag": "Blocked",
+			"date": "Feb 2026",
+			"lead": "Egypt has banned Roblox.",
+			"text": "The Supreme Council for Media Regulation started the block on February 4 over concerns about violent content. Every internet provider in the country has to enforce it.",
+			"end": "The council says the ban is part of a wider effort to stop the promotion of “outlaw culture” to young people.",
+			"sources": [
+				{
+					"name": "Egypt Today",
+					"url": "https://www.egypttoday.com/Article/1/144873/Roblox-banned-in-Egypt-amid-concerns-over-%E2%80%98violent-content%E2%80%99"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "IQ",
+			"map": "368",
+			"name": "Iraq",
+			"status": "blocked",
+			"tag": "Blocked again",
+			"date": "Oct 2026",
+			"lead": "Iraq has blocked Roblox again.",
+			"text": "The first ban came in October 2025, over the safety of children. It was lifted for the summer holidays in July 2026, then came back on October 3 with the new school year and a court order.",
+			"end": "The communications minister said on October 4 that the block would go on for a week, and that Roblox was ready to turn off chat. No end to it has been announced, but tests by OONI have reached the website from Iraqi networks since mid-October. The Kurdistan Region has its own ban, on family internet packages.",
+			"sources": [
+				{
+					"name": "Alsumaria (Arabic)",
+					"url": "https://www.alsumaria.tv/news/localnews/577397/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%AD%D8%AC%D8%A8-%D9%84%D8%B9%D8%A8%D8%A9-%D8%B1%D9%88%D8%A8%D9%84%D9%88%D9%83%D8%B3-roblox"
+				},
+				{
+					"name": "Ultra Iraq (Arabic)",
+					"url": "https://ultrairaq.ultrasawt.com/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%B3%D9%86%D8%AF-%D9%8A%D8%B9%D9%84%D9%86-%D8%AD%D8%B8%D8%B1-%D8%B1%D9%88%D8%A8%D9%84%D9%88%D9%83%D8%B3-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D8%A4%D9%82%D8%AA%D9%8B%D8%A7/%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1"
+				},
+				{
+					"name": "The New Region",
+					"url": "https://thenewregion.com/posts/3500"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "KP",
+			"map": "408",
+			"name": "North Korea",
+			"status": "blocked",
+			"tag": "Blocked",
+			"date": "No specific ban",
+			"lead": "Roblox can’t be reached from North Korea.",
+			"text": "There is no ban aimed at Roblox. The state blocks nearly every foreign website, so the platform is unavailable along with the rest of the internet.",
+			"sources": [
+				{
+					"name": "Wikipedia",
+					"url": "https://en.wikipedia.org/wiki/Censorship_of_Roblox"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "OM",
+			"map": "512",
+			"name": "Oman",
+			"status": "blocked",
+			"tag": "Blocked",
+			"date": "Jun 2025",
+			"lead": "Oman has banned Roblox.",
+			"text": "The country’s telecom regulator told the newspaper Atheer that the platform is “officially banned”.",
+			"points": {
+				"title": "Concerns raised in the report include:",
+				"items": [
+					"Inappropriate content",
+					"Harassment and exploitation of minors",
+					"Addiction",
+					"Open in-game purchases"
+				]
+			},
+			"end": "The same report found that some players in Oman could still get on.",
+			"sources": [
+				{
+					"name": "Atheer (Arabic)",
+					"url": "https://www.atheer.om//2025/06/03/090031"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "PS",
+			"map": "275",
+			"name": "Palestine",
+			"status": "blocked",
+			"tag": "Blocked",
+			"date": "Nov 2025",
+			"lead": "Palestine has banned Roblox.",
+			"text": "The Ministry of Communications and Digital Economy announced a complete ban after finding “immoral content” and dangerous behavior on the platform.",
+			"end": "It says open interaction between users leaves children vulnerable to harassment and content that is not suitable for their age. The ministry said it would work with internet providers to enforce the ban.",
+			"sources": [
+				{
+					"name": "Sada News",
+					"url": "https://www.sadanews.ps/en/business/250466.html"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "QA",
+			"map": "634",
+			"name": "Qatar",
+			"status": "blocked",
+			"tag": "Blocked",
+			"date": "Aug 2025",
+			"lead": "Qatar has blocked Roblox.",
+			"text": "Players were stopped at the home screen with a “No Network” message in August 2025, after a wave of posts calling on the government to act over child safety. The website stopped loading too.",
+			"end": "The government had not issued a statement confirming the ban when it was reported.",
+			"sources": [
+				{
+					"name": "Gulf News",
+					"url": "https://gulfnews.com/world/gulf/qatar/qatar-blocks-popular-online-game-roblox-amid-child-safety-concerns-1.500232420"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "TR",
+			"map": "792",
+			"name": "Turkey",
+			"status": "blocked",
+			"tag": "Blocked",
+			"date": "Aug 2024",
+			"lead": "Turkey has blocked Roblox since August 7, 2024.",
+			"text": "A court in Adana ordered the block over content that could lead to the exploitation of children.",
+			"end": "In June 2026, several news outlets reported that the ban was lifted after 680 days. Ministry sources told Webtekno that this was not correct, and the block is still in place.",
+			"sources": [
+				{
+					"name": "Reuters",
+					"url": "https://www.reuters.com/technology/turkey-blocks-roblox-access-over-abuse-concerns-justice-minister-says-2024-08-08/"
+				},
+				{
+					"name": "Webtekno (Turkish)",
+					"url": "https://www.webtekno.com/roblox-turkiye-erisime-acildi-h218608.html"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US",
+			"map": "840",
+			"name": "United States",
+			"status": "sued",
+			"tag": "Federal lawsuit",
+			"date": "Dec 2026",
+			"lead": "The Federal Trade Commission is suing Roblox and its CEO, David Baszucki.",
+			"text": "The FTC filed the lawsuit on December 22 with Pennsylvania and Utah. It alleges Roblox failed to protect children from predators and deceived parents about its safety controls.",
+			"points": {
+				"title": "The lawsuit alleges:",
+				"items": [
+					"Children as young as five could sign up without a parent’s consent",
+					"Adults could message children by default until November 2024",
+					"Most abuse reports were closed without human review",
+					"Banned users could return on new accounts"
+				]
+			},
+			"end": "Roblox says it disagrees with “these flawed claims”.",
+			"sources": [
+				{
+					"name": "FTC",
+					"url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-AR",
+			"map": "US-05",
+			"name": "Arkansas",
+			"status": "sued",
+			"tag": "Lawsuit",
+			"date": "Jun 2026",
+			"lead": "Arkansas is suing Roblox and Discord.",
+			"text": "The Attorney General is alleging that predators meet children on Roblox, then move them to Discord, and that both companies knew.",
+			"points": {
+				"title": "The lawsuit alleges Roblox:",
+				"items": [
+					"Held back age verification technology it already had",
+					"Rejected employee proposals to warn children about grooming, because warnings would lower engagement",
+					"Told parents it was the “#1 safe gaming site for kids”"
+				]
+			},
+			"end": "The state wants damages and the profits both companies made from Arkansas consumers.",
+			"sources": [
+				{
+					"name": "Arkansas Attorney General",
+					"url": "https://arkansasag.gov/news-release/attorney-general-griffin-sues-roblox-and-discord-for-knowingly-profiting-from-putting-children-at-risk/"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-FL",
+			"map": "US-12",
+			"name": "Florida",
+			"status": "sued",
+			"tag": "Lawsuit",
+			"date": "Dec 2025",
+			"lead": "Florida is suing Roblox.",
+			"text": "The Attorney General is alleging that Roblox deceived parents about how safe the platform is, while failing to keep children away from graphic adult content and predators.",
+			"end": "The state says Roblox did not use tools it already had, such as checking ages or asking for a parent’s consent at signup. It is seeking civil penalties and stronger protections.",
+			"sources": [
+				{
+					"name": "Florida Attorney General",
+					"url": "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-sues-roblox-misrepresenting-platforms-safety"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-IN",
+			"map": "US-18",
+			"name": "Indiana",
+			"status": "sued",
+			"tag": "Lawsuit",
+			"date": "May 2026",
+			"lead": "Indiana is suing Roblox and Discord.",
+			"text": "The Attorney General is alleging the platforms have not taken sufficient measures to protect children against predators, and says the effectiveness of their new safety features “remains to be seen”.",
+			"end": "The lawsuit cites Hailey Buzbee, a 17-year-old who was allegedly lured from her home after months of contact on Roblox and Discord. The state is seeking up to $5,000 for each knowing violation.",
+			"sources": [
+				{
+					"name": "Indiana Attorney General",
+					"url": "https://events.in.gov/event/to-protect-hoosier-children-from-online-predators-attorney-general-todd-rokita-sues-roblox-corp-and-discord-inc"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-IA",
+			"map": "US-19",
+			"name": "Iowa",
+			"status": "sued",
+			"tag": "Lawsuit",
+			"date": "Dec 2025",
+			"lead": "Iowa is suing Roblox.",
+			"text": "The Attorney General is alleging that Roblox failed to protect children from sexual exploitation and hid the dangers from parents.",
+			"end": "In May 2026, a judge ruled that the state’s consumer fraud claims can move forward. Some claims about moderation and addictive gameplay were dismissed.",
+			"sources": [
+				{
+					"name": "Iowa Attorney General",
+					"url": "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-sues-roblox-for-endangering-iowa-children"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-KY",
+			"map": "US-21",
+			"name": "Kentucky",
+			"status": "sued",
+			"tag": "Lawsuit",
+			"date": "Oct 2025",
+			"lead": "Kentucky is suing Roblox.",
+			"text": "The Attorney General called Roblox the “website of choice for child predators”.",
+			"points": {
+				"title": "The lawsuit alleges Roblox:",
+				"items": [
+					"Became a place for predators to target and groom children",
+					"Deliberately failed to put effective safety measures in place",
+					"Knowingly failed to tell parents about the dangers"
+				]
+			},
+			"end": "It also cites “assassination simulators” that appeared after the killing of Charlie Kirk. The state is seeking up to $2,000 for each willful violation.",
+			"sources": [
+				{
+					"name": "Kentucky Attorney General",
+					"url": "https://www.kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&prId=1832"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-LA",
+			"map": "US-22",
+			"name": "Louisiana",
+			"status": "sued",
+			"tag": "Lawsuit",
+			"date": "Aug 2025",
+			"lead": "Louisiana was the first state to sue Roblox.",
+			"text": "The Attorney General is alleging that Roblox designed a platform with no age verification, where adults can pose as children and children can get past the controls meant for them.",
+			"end": "The lawsuit names explicit games that were on the platform, including “Escape to Epstein Island” and “Diddy Party”. In August 2026, a judge dismissed some of the claims but let the one on unfair trade practices go ahead. Roblox has asked a higher court to look at it.",
+			"sources": [
+				{
+					"name": "NBC News",
+					"url": "https://www.nbcnews.com/tech/tech-news/louisiana-attorney-general-sues-roblox-calling-platform-perfect-place-rcna225144"
+				},
+				{
+					"name": "Roblox 10-Q, September 2026",
+					"url": "https://www.sec.gov/Archives/edgar/data/1315098/000162828026068253/rblx-20260930.htm"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-NE",
+			"map": "US-31",
+			"name": "Nebraska",
+			"status": "sued",
+			"tag": "Lawsuit",
+			"date": "Mar 2026",
+			"lead": "Nebraska is suing Roblox.",
+			"text": "The Attorney General is alleging that Roblox knew children were being exploited on its platform while it told parents it was safe.",
+			"points": {
+				"title": "The lawsuit alleges Roblox allows:",
+				"items": [
+					"Direct contact between minors and adult predators",
+					"Explicit and violent content that children as young as six can access",
+					"Parental controls that are difficult to use and easy to bypass"
+				]
+			},
+			"sources": [
+				{
+					"name": "Nebraska Attorney General",
+					"url": "https://ago.nebraska.gov/nebraska-attorney-general-hilgers-files-lawsuit-against-roblox-enabling-child-exploitation-and"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-NH",
+			"map": "US-33",
+			"name": "New Hampshire",
+			"status": "sued",
+			"tag": "Lawsuit",
+			"date": "Nov 2026",
+			"lead": "New Hampshire is suing Roblox.",
+			"text": "The state is alleging Roblox’s design allows communication between “adult strangers” and children, with ineffective chat filters and moderation.",
+			"points": {
+				"title": "The lawsuit also alleges:",
+				"items": [
+					"Roblox prioritized growth over safety, and knew about predators",
+					"Its design lets explicit content spread, such as condos",
+					"Virtual avatars and Robux can be “used as tools of exploitation”"
+				]
+			},
+			"end": "The state is seeking $10,000 for each violation. Roblox rejects the allegations.",
+			"sources": [
+				{
+					"name": "New Hampshire Department of Justice",
+					"url": "https://www.doj.nh.gov/news-and-media/attorney-general-formella-sues-roblox-deceptively-marketing-itself-safe-platform"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-OK",
+			"map": "US-40",
+			"name": "Oklahoma",
+			"status": "sued",
+			"tag": "Lawsuit",
+			"date": "May 2026",
+			"lead": "Oklahoma is suing Roblox.",
+			"text": "The Attorney General is alleging that Roblox put profit over child safety and was not honest with parents about the risks.",
+			"points": {
+				"title": "The lawsuit alleges:",
+				"items": [
+					"Children as young as five could make accounts and message strangers without a parent knowing",
+					"Adults could pose as children and easily get around bans",
+					"Employees felt pressure to avoid safety changes that could lower engagement"
+				]
+			},
+			"sources": [
+				{
+					"name": "Oklahoma Attorney General",
+					"url": "https://oklahoma.gov/oag/news/newsroom/2026/may/drummond-files-lawsuit-against-roblox-for-endangering-children-and-deceiving-parents.html"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-PA",
+			"map": "US-42",
+			"name": "Pennsylvania",
+			"status": "sued",
+			"tag": "Lawsuit with the FTC",
+			"date": "Dec 2026",
+			"lead": "Pennsylvania is suing Roblox alongside the FTC and Utah.",
+			"text": "The Attorney General is alleging that Roblox failed to protect young users from adults who used the platform to contact and exploit them.",
+			"end": "The lawsuit says signing up does not ask for an email address or a parent’s consent, so parents may never find out. The state wants safeguards for young users and notifications for their parents.",
+			"sources": [
+				{
+					"name": "Pennsylvania Attorney General",
+					"url": "https://www.attorneygeneral.gov/taking-action/ag-sunday-joins-coalition-in-lawsuit-against-roblox-regarding-online-gaming-platforms-alleged-failure-to-protect-children-from-predators/"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-TN",
+			"map": "US-47",
+			"name": "Tennessee",
+			"status": "sued",
+			"tag": "Lawsuit",
+			"date": "Dec 2025",
+			"lead": "Tennessee is suing Roblox.",
+			"text": "The Attorney General is alleging that Roblox lures children into a place it knows is dangerous but promises is safe, and compared the platform to “a creepy cargo van lingering at the edge of a playground”.",
+			"end": "In September 2026, a court refused to throw out the case. Roblox had argued that Section 230 and the First Amendment protected it.",
+			"sources": [
+				{
+					"name": "Tennessee Attorney General",
+					"url": "https://www.tn.gov/attorneygeneral/news/2025/12/18/pr25-60.html"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-UT",
+			"map": "US-49",
+			"name": "Utah",
+			"status": "sued",
+			"tag": "Lawsuit with the FTC",
+			"date": "Dec 2026",
+			"lead": "Utah is suing Roblox alongside the FTC and Pennsylvania.",
+			"text": "The lawsuit was filed in federal court in Salt Lake City and also names Roblox’s CEO, David Baszucki.",
+			"end": "It alleges that children could share home addresses and phone numbers in public chats without a parent’s consent. The Attorney General said Roblox told parents its playground was safe, “then left the gates wide open to predators”.",
+			"sources": [
+				{
+					"name": "The Salt Lake Tribune",
+					"url": "https://www.sltrib.com/news/politics/2026/12/22/utah-sues-roblox/"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "DZ",
+			"map": "012",
+			"name": "Algeria",
+			"status": "limited",
+			"tag": "Ban lifted, no chat",
+			"date": "Oct 2026",
+			"lead": "Algeria has lifted its ban on Roblox, but chat is still off.",
+			"text": "The platform was blocked in September 2025. It returned after Roblox added age estimation and expanded its parental controls.",
+			"end": "Chat stays off for everyone in Algeria until Roblox has better moderation in Arabic. Both sides also reached an early agreement to train Algerian developers.",
+			"sources": [
+				{
+					"name": "PocketGamer.biz",
+					"url": "https://www.pocketgamer.biz/algeria-lifts-ban-on-roblox-as-it-pens-new-partnership-to-train-local-game-developers/"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "BH",
+			"map": "048",
+			"name": "Bahrain",
+			"status": "limited",
+			"tag": "Chat off, ban proposed",
+			"date": "May 2026",
+			"lead": "Chat is off in Bahrain, and parliament has been asked to ban Roblox completely.",
+			"text": "A committee in parliament approved a proposal to block the game and remove it from app stores. The MP behind it cited contact between minors and strangers, unsuitable content and addiction.",
+			"end": "The telecom regulator says text and voice chat are already gone, and warned that a full block could push children towards VPNs and riskier websites.",
+			"sources": [
+				{
+					"name": "The Daily Tribune",
+					"url": "https://www.newsofbahrain.com/bahrain/133569.html"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "BR",
+			"map": "076",
+			"name": "Brazil",
+			"status": "limited",
+			"tag": "Rated 16+",
+			"date": "Apr 2026",
+			"lead": "Brazil has rated Roblox 16+.",
+			"text": "The government raised the rating under ECA Digital, the country’s new child safety law. Fortnite and Free Fire received the same one.",
+			"end": "The decision was based on features that keep players engaged without a break and on algorithms that recommend content. Roblox is not banned.",
+			"sources": [
+				{
+					"name": "Government of Brazil (Portuguese)",
+					"url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/04/eca-digital-classificacao-indicativa-de-16-redes-sociais-e-jogos-eletronicos-e-atualizada"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "ID",
+			"map": "360",
+			"name": "Indonesia",
+			"status": "limited",
+			"tag": "Limits under 16",
+			"date": "Mar 2026",
+			"lead": "Indonesia is restricting Roblox for anyone under 16.",
+			"text": "The government announced that accounts belonging to under-16s on “high risk” platforms would be deactivated from March 28. YouTube, TikTok, Instagram and X are also on the list.",
+			"end": "The communications minister cited pornography, cyberbullying, scams and addiction. Roblox has since introduced separate accounts for children.",
+			"sources": [
+				{
+					"name": "BBC",
+					"url": "https://www.bbc.co.uk/news/articles/cvg50168ddgo"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "JO",
+			"map": "400",
+			"name": "Jordan",
+			"status": "limited",
+			"tag": "Chat turned off",
+			"date": "Sep 2025",
+			"lead": "Roblox has removed chat in Jordan.",
+			"text": "The telecom regulator reached an agreement with Roblox to remove chat rooms and offensive content for players in the country. It called this “better than a full block”.",
+			"end": "Roblox had been reported as blocked in Jordan since 2020. The regulator says it will go back to Roblox if offensive content still appears.",
+			"sources": [
+				{
+					"name": "Ammon News (Arabic)",
+					"url": "https://www.ammonnews.net/article/947641"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "KW",
+			"map": "414",
+			"name": "Kuwait",
+			"status": "limited",
+			"tag": "Ban lifted, no chat",
+			"date": "Oct 2025",
+			"lead": "Kuwait has lifted its ban on Roblox, but chat stays off.",
+			"text": "The platform was blocked in August 2025 over its impact on children, and came back at the end of October.",
+			"points": {
+				"title": "To return, Roblox reportedly agreed to:",
+				"items": [
+					"Turn off in-game chat completely",
+					"Remove content and words that go against Kuwaiti customs and values",
+					"Add more safety features and parental controls"
+				]
+			},
+			"end": "The regulator will keep checking the game for new violations.",
+			"sources": [
+				{
+					"name": "Arab Times",
+					"url": "https://www.arabtimesonline.com/news/roblox-returns-to-kuwait-with-new-rules-for-kids-safety/"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "LB",
+			"map": "422",
+			"name": "Lebanon",
+			"status": "limited",
+			"tag": "Chat turned off",
+			"date": "Sep 2025",
+			"lead": "Roblox has turned off chat in Lebanon.",
+			"text": "Lebanon is one of 12 places in the Middle East where Roblox removed chat in September 2025, for players of every age. The game itself is not blocked.",
+			"end": "In June 2026, Roblox said chat would stay off in most of the region until its moderation in Arabic is as good as it is in English.",
+			"sources": [
+				{
+					"name": "The National",
+					"url": "https://www.thenationalnews.com/news/uae/2025/09/04/uae-clamps-down-on-regulation-of-video-game-roblox/"
+				},
+				{
+					"name": "PocketGamer.biz",
+					"url": "https://www.pocketgamer.biz/chat-will-remain-off-in-the-majority-of-the-middle-east-until-arabic-moderation-matures/"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "RU",
+			"map": "643",
+			"name": "Russia",
+			"status": "limited",
+			"tag": "Ban lifted, no chat",
+			"date": "Jun 2026",
+			"lead": "Russia has lifted its ban on Roblox, but chat is still off.",
+			"text": "The platform was blocked in December 2025. The regulator cited extremist content, calls to violence and LGBT “propaganda”.",
+			"end": "The Ministry of Digital Development says Roblox now complies with the country’s safety law. Players in Russia see “Chat is unavailable in your region”, and no date has been given for its return.",
+			"sources": [
+				{
+					"name": "Meduza (Russian)",
+					"url": "https://meduza.io/news/2026/06/11/roblox-snova-v-rossii-no-est-nyuans-tam-otklyuchili-chaty"
+				},
+				{
+					"name": "RIA Novosti (Russian)",
+					"url": "https://ria.ru/20260610/roblox-2098233747.html"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "SA",
+			"map": "682",
+			"name": "Saudi Arabia",
+			"status": "limited",
+			"tag": "Chat turned off",
+			"date": "Sep 2025",
+			"lead": "Roblox has turned off chat in Saudi Arabia.",
+			"text": "Text and voice chat went off for everyone in the country, in coordination with the media regulator. It was announced as a temporary step to protect children.",
+			"end": "Chat was still off in June 2026, when Roblox said its moderation in Arabic has to get better first. The game itself is not blocked.",
+			"sources": [
+				{
+					"name": "Gulf News",
+					"url": "https://gulfnews.com/world/gulf/saudi/roblox-halts-chat-features-in-saudi-arabia-to-boost-child-safety-1.500256843"
+				},
+				{
+					"name": "PocketGamer.biz",
+					"url": "https://www.pocketgamer.biz/chat-will-remain-off-in-the-majority-of-the-middle-east-until-arabic-moderation-matures/"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "SY",
+			"map": "760",
+			"name": "Syria",
+			"status": "limited",
+			"tag": "Chat turned off",
+			"date": "Sep 2025",
+			"lead": "Roblox has turned off chat in Syria.",
+			"text": "Syria is one of 12 places in the Middle East where Roblox removed chat in September 2025, for players of every age.",
+			"end": "Getting on has been unreliable too. The group Unblock Syria says Roblox stopped opening in June and again in September 2026, and that it worked again on December 14. Nobody has said why.",
+			"sources": [
+				{
+					"name": "The National",
+					"url": "https://www.thenationalnews.com/news/uae/2025/09/04/uae-clamps-down-on-regulation-of-video-game-roblox/"
+				},
+				{
+					"name": "Unblock Syria",
+					"url": "https://unblocksyria.com/en/services/roblox"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "AE",
+			"map": "784",
+			"name": "United Arab Emirates",
+			"status": "limited",
+			"tag": "Chat turned off",
+			"date": "Sep 2025",
+			"lead": "Roblox has turned off chat in the United Arab Emirates.",
+			"text": "People there can still play, but nobody can use in-game chat. Roblox switched it off after talks with the telecom regulator, over child safety and how hard it is to moderate chat in Arabic.",
+			"end": "Roblox says it wants to bring chat back, but hasn’t said when.",
+			"sources": [
+				{
+					"name": "The National",
+					"url": "https://www.thenationalnews.com/arts-culture/pop-culture/2026/04/13/roblox-expands-child-safety-controls-but-middle-east-chat-remains-off-as-arabic-ai-catches-up/"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "VN",
+			"map": "704",
+			"name": "Vietnam",
+			"status": "limited",
+			"tag": "Local version only",
+			"date": "Aug 2026",
+			"lead": "Players in Vietnam can only use a local version of Roblox.",
+			"text": "It is run by the Vietnamese publisher VNG and went fully live on August 13.",
+			"points": {
+				"title": "The local version reportedly:",
+				"items": [
+					"Blocks around 80% of games",
+					"Turns off chat",
+					"Limits playtime to 3 hours a day, which other reports say is only for under-18s",
+					"Stops players from using a VPN to reach the global version"
+				]
+			},
+			"end": "No official reason has been given.",
+			"sources": [
+				{
+					"name": "Proton VPN",
+					"url": "https://protonvpn.com/blog/vietnam-vpn-spike"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "YE",
+			"map": "887",
+			"name": "Yemen",
+			"status": "limited",
+			"tag": "Chat turned off",
+			"date": "Sep 2025",
+			"lead": "Roblox has turned off chat in Yemen.",
+			"text": "Yemen is one of 12 places in the Middle East where Roblox removed chat in September 2025, for players of every age.",
+			"end": "We found no announcement of a full ban. In June 2026, Roblox said chat would stay off in most of the region until its moderation in Arabic is better.",
+			"sources": [
+				{
+					"name": "The National",
+					"url": "https://www.thenationalnews.com/news/uae/2025/09/04/uae-clamps-down-on-regulation-of-video-game-roblox/"
+				},
+				{
+					"name": "PocketGamer.biz",
+					"url": "https://www.pocketgamer.biz/chat-will-remain-off-in-the-majority-of-the-middle-east-until-arabic-moderation-matures/"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "AU",
+			"map": "036",
+			"name": "Australia",
+			"status": "settled",
+			"tag": "Binding promise",
+			"date": "Aug 2026",
+			"lead": "Roblox has made a legally binding promise to Australia’s online safety regulator.",
+			"text": "Tests by eSafety found that adults could still send connection requests to children without a parent’s consent.",
+			"points": {
+				"title": "Roblox agreed to:",
+				"items": [
+					"Stop adults from contacting children they don’t know without a parent’s consent",
+					"Make children’s accounts private by default",
+					"Tell users the outcome of their reports",
+					"Bring in an independent auditor"
+				]
+			},
+			"end": "Roblox had three months to make the changes, and eSafety can go to court if it breaks the agreement. Roblox believes it was already following the law.",
+			"sources": [
+				{
+					"name": "eSafety Commissioner",
+					"url": "https://www.esafety.gov.au/newsroom/media-releases/esafety-secures-court-enforceable-undertaking-from-roblox-to-do-more-to-protect-australian-kids-from-grooming-and-sexual-exploitation"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-AL",
+			"map": "US-01",
+			"name": "Alabama",
+			"status": "settled",
+			"tag": "$12.2M settlement",
+			"date": "Apr 2026",
+			"lead": "Roblox has agreed to pay Alabama $12.2 million.",
+			"text": "The money will fund school resource officers across the state.",
+			"points": {
+				"title": "The settlement requires:",
+				"items": [
+					"Age verification for all users",
+					"No chat between adults and users under 16, unless they are Trusted Friends",
+					"No encryption on communication involving minors, so law enforcement can investigate",
+					"More control for parents over chats, games and Robux",
+					"A liaison to work with Alabama law enforcement"
+				]
+			},
+			"sources": [
+				{
+					"name": "Alabama Attorney General",
+					"url": "https://www.alabamaag.gov/attorney-general-marshall-announces-12-2-million-settlement-with-roblox-to-ensure-child-safety/"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-KS",
+			"map": "US-20",
+			"name": "Kansas",
+			"status": "settled",
+			"tag": "$10.3M settlement",
+			"date": "Sep 2026",
+			"lead": "Roblox has agreed to a $10.3 million settlement with Kansas.",
+			"text": "It will pay the state $9.8 million over three years and spend $500,000 on an online safety campaign.",
+			"points": {
+				"title": "The settlement requires:",
+				"items": [
+					"Age checks for all users",
+					"Chat limited to similar age groups by default for users under 18",
+					"Parental approval for users under 16 to send or receive Robux",
+					"A specialist in Kansas to work with law enforcement"
+				]
+			},
+			"end": "Roblox would owe another $10 million if it breaks the agreement.",
+			"sources": [
+				{
+					"name": "Kansas Attorney General",
+					"url": "https://www.ag.ks.gov/Home/Components/News/News/365/1292"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-MS",
+			"map": "US-28",
+			"name": "Mississippi",
+			"status": "settled",
+			"tag": "$9M settlement",
+			"date": "Jun 2026",
+			"lead": "Roblox has reached a settlement with Mississippi.",
+			"text": "It includes $9 million for digital literacy and parent education.",
+			"points": {
+				"title": "The settlement requires:",
+				"items": [
+					"Age verification and parental consent",
+					"No contact between adults and minors",
+					"No notifications at night",
+					"No personalized ads for minors without a parent’s consent",
+					"A liaison in the state for law enforcement"
+				]
+			},
+			"end": "Another $5 million is there to make sure Roblox complies.",
+			"sources": [
+				{
+					"name": "WLOX",
+					"url": "https://www.wlox.com/2026/06/22/ms-attorney-general-reaches-agreement-with-roblox-ongoing-effort-protect-children-online/"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-MT",
+			"map": "US-30",
+			"name": "Montana",
+			"status": "settled",
+			"tag": "$11M settlement",
+			"date": "Dec 2026",
+			"lead": "Roblox has agreed to pay $11 million to settle Montana’s claims that the platform harmed minors.",
+			"text": "It still needs a judge’s approval, with a hearing set for January 22.",
+			"points": {
+				"title": "The settlement would require:",
+				"items": [
+					"Age checks beyond self-declared age",
+					"Limits on chat between adults and minors",
+					"More parental controls",
+					"A regional liaison for law enforcement"
+				]
+			},
+			"end": "The money would be managed by a new nonprofit instead of the state. The judge wants to know how it would be spent, and 18 legislators have asked to take part in the hearing.",
+			"sources": [
+				{
+					"name": "Daily Montanan",
+					"url": "https://dailymontanan.com/2026/12/24/group-of-18-legislators-seek-to-join-roblox-settlement/"
+				},
+				{
+					"name": "Montana Department of Justice",
+					"url": "https://dojmt.gov/attorney-general-knudsen-announces-11-million-settlement-with-a-video-game-developer-for-harming-minors/"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-NV",
+			"map": "US-32",
+			"name": "Nevada",
+			"status": "settled",
+			"tag": "$12.5M settlement",
+			"date": "Apr 2026",
+			"lead": "Roblox has agreed to a $12.5 million settlement with Nevada.",
+			"text": "The state calls it a first-of-its-kind agreement.",
+			"points": {
+				"title": "The settlement requires:",
+				"items": [
+					"Age verification for all users",
+					"$10 million for programs that get children away from screens",
+					"$1 million for an online safety campaign over 2 years",
+					"$1.5 million for a liaison to work with Nevada law enforcement",
+					"No encryption on communication involving minors"
+				]
+			},
+			"sources": [
+				{
+					"name": "Nevada Attorney General",
+					"url": "https://ag.nv.gov/News/PR/2026/Attorney_General_Ford_Announces_Legal_Agreement_with_Roblox/"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-SD",
+			"map": "US-46",
+			"name": "South Dakota",
+			"status": "settled",
+			"tag": "$8.6M settlement",
+			"date": "Jul 2026",
+			"lead": "Roblox has agreed to pay South Dakota at least $8.6 million.",
+			"text": "The money will be paid by July 2030. It goes to a task force on crimes against children, the Department of Education and consumer protection.",
+			"points": {
+				"title": "The settlement requires:",
+				"items": [
+					"Age verification for all users, with a face scan or government ID",
+					"Tools for parents to block games and view chats",
+					"Tighter restrictions on chat"
+				]
+			},
+			"end": "The state can receive more if other states reach better deals.",
+			"sources": [
+				{
+					"name": "South Dakota Public Broadcasting",
+					"url": "https://www.sdpb.org/crime-courts/2026-07-13/roblox-settlement-yields-tighter-restrictions-over-8-million-for-south-dakota"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-TX",
+			"map": "US-48",
+			"name": "Texas",
+			"status": "settled",
+			"tag": "$75M settlement",
+			"date": "Dec 2026",
+			"lead": "Roblox has agreed to pay Texas $75 million to settle a child safety lawsuit filed in November 2025.",
+			"points": {
+				"title": "The settlement requires:",
+				"items": [
+					"Age checks for all users to access chat",
+					"No chat between adults and users under 16, unless they are Trusted Friends or a linked parent",
+					"Parental approval for users under 16 to send or receive Robux",
+					"Parental consent for users under 16 to access games focused on sensitive issues",
+					"Daily time limits that parents can set for users under 16, by the end of 2027",
+					"A permanent ban after one confirmed severe violation, such as grooming"
+				]
+			},
+			"end": "Roblox will pay $15 million a year in five installments through 2030. Most of the safety terms last five years once a judge signs the settlement. Roblox denies the allegations and admits no liability.",
+			"sources": [
+				{
+					"name": "FOX 4",
+					"url": "https://www.fox4news.com/news/roblox-settles-texas-child-safety-lawsuit-75m-agrees-new-protections"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-WV",
+			"map": "US-54",
+			"name": "West Virginia",
+			"status": "settled",
+			"tag": "$11.08M settlement",
+			"date": "Apr 2026",
+			"lead": "Roblox has agreed to pay West Virginia $11.08 million.",
+			"text": "A state investigation found that Roblox’s design exposed children to predators, grooming, and sexual and violent content.",
+			"points": {
+				"title": "The settlement requires:",
+				"items": [
+					"Age verification for chat",
+					"No contact between adults and users under 16, unless they are Trusted Friends",
+					"An alert the first time a minor enters a private chat",
+					"$1.5 million for a public safety campaign across 3 years",
+					"A safety specialist in the state to train and work with law enforcement"
+				]
+			},
+			"sources": [
+				{
+					"name": "West Virginia Attorney General",
+					"url": "https://ago.wv.gov/article/west-virginia-reaches-11-million-settlement-roblox-prompts-major-child-safety-overhaul"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "NL",
+			"map": "528",
+			"name": "Netherlands",
+			"status": "review",
+			"tag": "Investigation",
+			"date": "Jan 2026",
+			"lead": "The Netherlands is investigating Roblox.",
+			"text": "The consumer regulator, ACM, is looking into whether Roblox does enough to protect minors under the EU’s Digital Services Act.",
+			"end": "Roblox says it is “strongly committed” to complying and pointed to its age checks, which limit communication between children and adults.",
+			"sources": [
+				{
+					"name": "Insurance Journal",
+					"url": "https://www.insurancejournal.com/news/international/2026/02/02/856444.htm"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "PH",
+			"map": "608",
+			"name": "Philippines",
+			"status": "review",
+			"tag": "Ban proposed",
+			"date": "Aug 2026",
+			"lead": "The Philippines’ interior secretary is calling for a total ban on Roblox.",
+			"text": "Jonvic Remulla made the call after a fatal shooting at a school in Zamboanga City, saying footage of the attack looked like a video game and that Roblox has a link to the dark web.",
+			"end": "No ban is in place. Roblox has said its filters, age checks and moderation protect players in the country.",
+			"sources": [
+				{
+					"name": "GMA News",
+					"url": "https://www.gmanetwork.com/news/topstories/nation/999258/roblox-ban-remulla-ateneo-de-zamboanga-shooting/story/"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-AZ",
+			"map": "US-04",
+			"name": "Arizona",
+			"status": "review",
+			"tag": "Investigation",
+			"date": "Oct 2026",
+			"lead": "Arizona is taking Roblox to court over missing records.",
+			"text": "The Attorney General is investigating whether Roblox lacks “basic precautions” against violence, exploitation and content that is not suitable for children.",
+			"end": "The state says it asked for information repeatedly this year and never got complete answers. It wants a judge to order Roblox to hand it over, or hold the company in contempt.",
+			"sources": [
+				{
+					"name": "KJZZ",
+					"url": "https://www.kjzz.org/business/2026-10-16/mayes-asks-court-to-compel-roblox-to-produce-data-related-to-child-safety-investigation"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-CT",
+			"map": "US-09",
+			"name": "Connecticut",
+			"status": "review",
+			"tag": "Investigation",
+			"date": "May 2026",
+			"lead": "Connecticut is investigating Roblox.",
+			"text": "The Attorney General wants to know what Roblox knew about child exploitation on its platform and how it profited.",
+			"points": {
+				"title": "The state is asking for records on:",
+				"items": [
+					"The age of its users in Connecticut, and the money made from them",
+					"A game that recreated the Sandy Hook school shooting",
+					"The ban of Schlep, a self-described predator hunter",
+					"The experts Roblox says it consulted on safety"
+				]
+			},
+			"sources": [
+				{
+					"name": "Connecticut Attorney General",
+					"url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-investigation-into-roblox-over-harm-to-children"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-GA",
+			"map": "US-13",
+			"name": "Georgia",
+			"status": "review",
+			"tag": "Investigation",
+			"date": "Feb 2026",
+			"lead": "Georgia is investigating Roblox.",
+			"text": "The Attorney General wants to determine whether Roblox is breaking consumer protection law and putting children at risk.",
+			"points": {
+				"title": "The state is asking for:",
+				"items": [
+					"Reports of abuse from users in Georgia",
+					"Documents on chat and game moderation",
+					"Documents on age verification",
+					"Marketing that says the platform is suitable for children"
+				]
+			},
+			"end": "It follows the recovery of two missing girls who had been talking to a 19-year-old stranger on Roblox.",
+			"sources": [
+				{
+					"name": "Georgia Attorney General",
+					"url": "https://law.georgia.gov/node/21716"
+				}
+			],
+			"checked": "2026-12-29"
+		},
+		{
+			"code": "US-SC",
+			"map": "US-45",
+			"name": "South Carolina",
+			"status": "review",
+			"tag": "Investigation",
+			"date": "Dec 2025",
+			"lead": "South Carolina is investigating Roblox.",
+			"text": "The Attorney General says Roblox deserves to be held accountable if it is deceiving parents about its safety.",
+			"points": {
+				"title": "The state is asking for:",
+				"items": [
+					"The number of minors in South Carolina who use Roblox",
+					"How content is moderated",
+					"Whether advertisers can target minors"
+				]
+			},
+			"end": "It is also looking at possible violations of the state’s law on money services.",
+			"sources": [
+				{
+					"name": "South Carolina Attorney General",
+					"url": "https://www.scag.gov/about-the-office/news/attorney-general-alan-wilson-announces-investigation-into-roblox-corporation/"
+				}
+			],
+			"checked": "2026-12-29"
+		}
+	]
+}

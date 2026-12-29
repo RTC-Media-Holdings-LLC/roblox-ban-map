@@ -1,0 +1,18 @@
+{
+	"code": "AE",
+	"map": "784",
+	"name": "United Arab Emirates",
+	"status": "limited",
+	"tag": "Chat turned off",
+	"date": "Sep 2025",
+	"lead": "Roblox has turned off chat in the United Arab Emirates.",
+	"text": "People there can still play, but nobody can use in-game chat. Roblox switched it off after talks with the telecom regulator, over child safety and how hard it is to moderate chat in Arabic.",
+	"end": "Roblox says it wants to bring chat back, but hasn’t said when.",
+	"sources": [
+		{
+			"name": "The National",
+			"url": "https://www.thenationalnews.com/arts-culture/pop-culture/2026/04/13/roblox-expands-child-safety-controls-but-middle-east-chat-remains-off-as-arabic-ai-catches-up/"
+		}
+	],
+	"checked": "2026-12-29"
+}

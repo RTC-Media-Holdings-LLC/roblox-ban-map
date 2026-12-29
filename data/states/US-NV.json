@@ -1,0 +1,27 @@
+{
+	"code": "US-NV",
+	"map": "US-32",
+	"name": "Nevada",
+	"status": "settled",
+	"tag": "$12.5M settlement",
+	"date": "Apr 2026",
+	"lead": "Roblox has agreed to a $12.5 million settlement with Nevada.",
+	"text": "The state calls it a first-of-its-kind agreement.",
+	"points": {
+		"title": "The settlement requires:",
+		"items": [
+			"Age verification for all users",
+			"$10 million for programs that get children away from screens",
+			"$1 million for an online safety campaign over 2 years",
+			"$1.5 million for a liaison to work with Nevada law enforcement",
+			"No encryption on communication involving minors"
+		]
+	},
+	"sources": [
+		{
+			"name": "Nevada Attorney General",
+			"url": "https://ag.nv.gov/News/PR/2026/Attorney_General_Ford_Announces_Legal_Agreement_with_Roblox/"
+		}
+	],
+	"checked": "2026-12-29"
+}

@@ -1,0 +1,31 @@
+{
+	"code": "US-MT",
+	"map": "US-30",
+	"name": "Montana",
+	"status": "settled",
+	"tag": "$11M settlement",
+	"date": "Dec 2026",
+	"lead": "Roblox has agreed to pay $11 million to settle Montana’s claims that the platform harmed minors.",
+	"text": "It still needs a judge’s approval, with a hearing set for January 22.",
+	"points": {
+		"title": "The settlement would require:",
+		"items": [
+			"Age checks beyond self-declared age",
+			"Limits on chat between adults and minors",
+			"More parental controls",
+			"A regional liaison for law enforcement"
+		]
+	},
+	"end": "The money would be managed by a new nonprofit instead of the state. The judge wants to know how it would be spent, and 18 legislators have asked to take part in the hearing.",
+	"sources": [
+		{
+			"name": "Daily Montanan",
+			"url": "https://dailymontanan.com/2026/12/24/group-of-18-legislators-seek-to-join-roblox-settlement/"
+		},
+		{
+			"name": "Montana Department of Justice",
+			"url": "https://dojmt.gov/attorney-general-knudsen-announces-11-million-settlement-with-a-video-game-developer-for-harming-minors/"
+		}
+	],
+	"checked": "2026-12-29"
+}

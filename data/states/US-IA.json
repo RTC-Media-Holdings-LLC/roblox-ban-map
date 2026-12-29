@@ -1,0 +1,18 @@
+{
+	"code": "US-IA",
+	"map": "US-19",
+	"name": "Iowa",
+	"status": "sued",
+	"tag": "Lawsuit",
+	"date": "Dec 2025",
+	"lead": "Iowa is suing Roblox.",
+	"text": "The Attorney General is alleging that Roblox failed to protect children from sexual exploitation and hid the dangers from parents.",
+	"end": "In May 2026, a judge ruled that the state’s consumer fraud claims can move forward. Some claims about moderation and addictive gameplay were dismissed.",
+	"sources": [
+		{
+			"name": "Iowa Attorney General",
+			"url": "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-sues-roblox-for-endangering-iowa-children"
+		}
+	],
+	"checked": "2026-12-29"
+}

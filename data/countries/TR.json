@@ -1,0 +1,22 @@
+{
+	"code": "TR",
+	"map": "792",
+	"name": "Turkey",
+	"status": "blocked",
+	"tag": "Blocked",
+	"date": "Aug 2024",
+	"lead": "Turkey has blocked Roblox since August 7, 2024.",
+	"text": "A court in Adana ordered the block over content that could lead to the exploitation of children.",
+	"end": "In June 2026, several news outlets reported that the ban was lifted after 680 days. Ministry sources told Webtekno that this was not correct, and the block is still in place.",
+	"sources": [
+		{
+			"name": "Reuters",
+			"url": "https://www.reuters.com/technology/turkey-blocks-roblox-access-over-abuse-concerns-justice-minister-says-2024-08-08/"
+		},
+		{
+			"name": "Webtekno (Turkish)",
+			"url": "https://www.webtekno.com/roblox-turkiye-erisime-acildi-h218608.html"
+		}
+	],
+	"checked": "2026-12-29"
+}

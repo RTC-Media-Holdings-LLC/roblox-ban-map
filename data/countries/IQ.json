@@ -1,0 +1,26 @@
+{
+	"code": "IQ",
+	"map": "368",
+	"name": "Iraq",
+	"status": "blocked",
+	"tag": "Blocked again",
+	"date": "Oct 2026",
+	"lead": "Iraq has blocked Roblox again.",
+	"text": "The first ban came in October 2025, over the safety of children. It was lifted for the summer holidays in July 2026, then came back on October 3 with the new school year and a court order.",
+	"end": "The communications minister said on October 4 that the block would go on for a week, and that Roblox was ready to turn off chat. No end to it has been announced, but tests by OONI have reached the website from Iraqi networks since mid-October. The Kurdistan Region has its own ban, on family internet packages.",
+	"sources": [
+		{
+			"name": "Alsumaria (Arabic)",
+			"url": "https://www.alsumaria.tv/news/localnews/577397/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%AD%D8%AC%D8%A8-%D9%84%D8%B9%D8%A8%D8%A9-%D8%B1%D9%88%D8%A8%D9%84%D9%88%D9%83%D8%B3-roblox"
+		},
+		{
+			"name": "Ultra Iraq (Arabic)",
+			"url": "https://ultrairaq.ultrasawt.com/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%B3%D9%86%D8%AF-%D9%8A%D8%B9%D9%84%D9%86-%D8%AD%D8%B8%D8%B1-%D8%B1%D9%88%D8%A8%D9%84%D9%88%D9%83%D8%B3-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D8%A4%D9%82%D8%AA%D9%8B%D8%A7/%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1"
+		},
+		{
+			"name": "The New Region",
+			"url": "https://thenewregion.com/posts/3500"
+		}
+	],
+	"checked": "2026-12-29"
+}

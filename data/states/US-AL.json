@@ -1,0 +1,27 @@
+{
+	"code": "US-AL",
+	"map": "US-01",
+	"name": "Alabama",
+	"status": "settled",
+	"tag": "$12.2M settlement",
+	"date": "Apr 2026",
+	"lead": "Roblox has agreed to pay Alabama $12.2 million.",
+	"text": "The money will fund school resource officers across the state.",
+	"points": {
+		"title": "The settlement requires:",
+		"items": [
+			"Age verification for all users",
+			"No chat between adults and users under 16, unless they are Trusted Friends",
+			"No encryption on communication involving minors, so law enforcement can investigate",
+			"More control for parents over chats, games and Robux",
+			"A liaison to work with Alabama law enforcement"
+		]
+	},
+	"sources": [
+		{
+			"name": "Alabama Attorney General",
+			"url": "https://www.alabamaag.gov/attorney-general-marshall-announces-12-2-million-settlement-with-roblox-to-ensure-child-safety/"
+		}
+	],
+	"checked": "2026-12-29"
+}

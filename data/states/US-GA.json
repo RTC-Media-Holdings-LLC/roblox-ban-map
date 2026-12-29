@@ -1,0 +1,27 @@
+{
+	"code": "US-GA",
+	"map": "US-13",
+	"name": "Georgia",
+	"status": "review",
+	"tag": "Investigation",
+	"date": "Feb 2026",
+	"lead": "Georgia is investigating Roblox.",
+	"text": "The Attorney General wants to determine whether Roblox is breaking consumer protection law and putting children at risk.",
+	"points": {
+		"title": "The state is asking for:",
+		"items": [
+			"Reports of abuse from users in Georgia",
+			"Documents on chat and game moderation",
+			"Documents on age verification",
+			"Marketing that says the platform is suitable for children"
+		]
+	},
+	"end": "It follows the recovery of two missing girls who had been talking to a 19-year-old stranger on Roblox.",
+	"sources": [
+		{
+			"name": "Georgia Attorney General",
+			"url": "https://law.georgia.gov/node/21716"
+		}
+	],
+	"checked": "2026-12-29"
+}

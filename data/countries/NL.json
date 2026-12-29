@@ -1,0 +1,18 @@
+{
+	"code": "NL",
+	"map": "528",
+	"name": "Netherlands",
+	"status": "review",
+	"tag": "Investigation",
+	"date": "Jan 2026",
+	"lead": "The Netherlands is investigating Roblox.",
+	"text": "The consumer regulator, ACM, is looking into whether Roblox does enough to protect minors under the EU’s Digital Services Act.",
+	"end": "Roblox says it is “strongly committed” to complying and pointed to its age checks, which limit communication between children and adults.",
+	"sources": [
+		{
+			"name": "Insurance Journal",
+			"url": "https://www.insurancejournal.com/news/international/2026/02/02/856444.htm"
+		}
+	],
+	"checked": "2026-12-29"
+}

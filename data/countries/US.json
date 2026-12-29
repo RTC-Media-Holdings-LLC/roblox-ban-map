@@ -1,0 +1,27 @@
+{
+	"code": "US",
+	"map": "840",
+	"name": "United States",
+	"status": "sued",
+	"tag": "Federal lawsuit",
+	"date": "Dec 2026",
+	"lead": "The Federal Trade Commission is suing Roblox and its CEO, David Baszucki.",
+	"text": "The FTC filed the lawsuit on December 22 with Pennsylvania and Utah. It alleges Roblox failed to protect children from predators and deceived parents about its safety controls.",
+	"points": {
+		"title": "The lawsuit alleges:",
+		"items": [
+			"Children as young as five could sign up without a parent’s consent",
+			"Adults could message children by default until November 2024",
+			"Most abuse reports were closed without human review",
+			"Banned users could return on new accounts"
+		]
+	},
+	"end": "Roblox says it disagrees with “these flawed claims”.",
+	"sources": [
+		{
+			"name": "FTC",
+			"url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety"
+		}
+	],
+	"checked": "2026-12-29"
+}

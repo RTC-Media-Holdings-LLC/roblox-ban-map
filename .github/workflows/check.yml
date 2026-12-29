@@ -1,0 +1,85 @@
+name: Check
+
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Codes to check, such as IQ,US-TX. Leave empty for the places whose turn it is.'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check
+
+jobs:
+  # Reads the web with the API key, and cannot write to the repository.
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    outputs:
+      ready: ${{ steps.key.outputs.ready }}
+    steps:
+      - id: key
+        env:
+          KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -n "$KEY" ]; then echo ready=true >> "$GITHUB_OUTPUT"
+          else echo '::notice::Nothing was checked: there is no ANTHROPIC_API_KEY secret yet.'; fi
+      - if: steps.key.outputs.ready
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - if: steps.key.outputs.ready
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - if: steps.key.outputs.ready
+        run: npm ci --ignore-scripts
+      # Only a hint, so a check goes on without it.
+      - if: steps.key.outputs.ready
+        run: npm run network
+        continue-on-error: true
+      - if: steps.key.outputs.ready
+        run: npm run check -- ${ONLY:+--only "$ONLY"}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODEL: ${{ vars.MODEL }}
+          ONLY: ${{ inputs.only }}
+      - if: steps.key.outputs.ready
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: result
+          path: .run/result.json
+          include-hidden-files: true
+
+  # Saves what was found, and never sees the API key.
+  save:
+    needs: look
+    if: needs.look.outputs.ready
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: result
+          path: .run
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          npm run save
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -1,0 +1,18 @@
+{
+	"code": "US-PA",
+	"map": "US-42",
+	"name": "Pennsylvania",
+	"status": "sued",
+	"tag": "Lawsuit with the FTC",
+	"date": "Dec 2026",
+	"lead": "Pennsylvania is suing Roblox alongside the FTC and Utah.",
+	"text": "The Attorney General is alleging that Roblox failed to protect young users from adults who used the platform to contact and exploit them.",
+	"end": "The lawsuit says signing up does not ask for an email address or a parent’s consent, so parents may never find out. The state wants safeguards for young users and notifications for their parents.",
+	"sources": [
+		{
+			"name": "Pennsylvania Attorney General",
+			"url": "https://www.attorneygeneral.gov/taking-action/ag-sunday-joins-coalition-in-lawsuit-against-roblox-regarding-online-gaming-platforms-alleged-failure-to-protect-children-from-predators/"
+		}
+	],
+	"checked": "2026-12-29"
+}

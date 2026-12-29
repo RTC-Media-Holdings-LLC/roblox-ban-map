@@ -1,0 +1,28 @@
+{
+	"code": "US-TX",
+	"map": "US-48",
+	"name": "Texas",
+	"status": "settled",
+	"tag": "$75M settlement",
+	"date": "Dec 2026",
+	"lead": "Roblox has agreed to pay Texas $75 million to settle a child safety lawsuit filed in November 2025.",
+	"points": {
+		"title": "The settlement requires:",
+		"items": [
+			"Age checks for all users to access chat",
+			"No chat between adults and users under 16, unless they are Trusted Friends or a linked parent",
+			"Parental approval for users under 16 to send or receive Robux",
+			"Parental consent for users under 16 to access games focused on sensitive issues",
+			"Daily time limits that parents can set for users under 16, by the end of 2027",
+			"A permanent ban after one confirmed severe violation, such as grooming"
+		]
+	},
+	"end": "Roblox will pay $15 million a year in five installments through 2030. Most of the safety terms last five years once a judge signs the settlement. Roblox denies the allegations and admits no liability.",
+	"sources": [
+		{
+			"name": "FOX 4",
+			"url": "https://www.fox4news.com/news/roblox-settles-texas-child-safety-lawsuit-75m-agrees-new-protections"
+		}
+	],
+	"checked": "2026-12-29"
+}

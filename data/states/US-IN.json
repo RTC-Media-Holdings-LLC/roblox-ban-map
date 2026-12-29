@@ -1,0 +1,18 @@
+{
+	"code": "US-IN",
+	"map": "US-18",
+	"name": "Indiana",
+	"status": "sued",
+	"tag": "Lawsuit",
+	"date": "May 2026",
+	"lead": "Indiana is suing Roblox and Discord.",
+	"text": "The Attorney General is alleging the platforms have not taken sufficient measures to protect children against predators, and says the effectiveness of their new safety features “remains to be seen”.",
+	"end": "The lawsuit cites Hailey Buzbee, a 17-year-old who was allegedly lured from her home after months of contact on Roblox and Discord. The state is seeking up to $5,000 for each knowing violation.",
+	"sources": [
+		{
+			"name": "Indiana Attorney General",
+			"url": "https://events.in.gov/event/to-protect-hoosier-children-from-online-predators-attorney-general-todd-rokita-sues-roblox-corp-and-discord-inc"
+		}
+	],
+	"checked": "2026-12-29"
+}

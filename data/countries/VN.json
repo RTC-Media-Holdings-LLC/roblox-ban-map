@@ -1,0 +1,27 @@
+{
+	"code": "VN",
+	"map": "704",
+	"name": "Vietnam",
+	"status": "limited",
+	"tag": "Local version only",
+	"date": "Aug 2026",
+	"lead": "Players in Vietnam can only use a local version of Roblox.",
+	"text": "It is run by the Vietnamese publisher VNG and went fully live on August 13.",
+	"points": {
+		"title": "The local version reportedly:",
+		"items": [
+			"Blocks around 80% of games",
+			"Turns off chat",
+			"Limits playtime to 3 hours a day, which other reports say is only for under-18s",
+			"Stops players from using a VPN to reach the global version"
+		]
+	},
+	"end": "No official reason has been given.",
+	"sources": [
+		{
+			"name": "Proton VPN",
+			"url": "https://protonvpn.com/blog/vietnam-vpn-spike"
+		}
+	],
+	"checked": "2026-12-29"
+}
