@@ -15,7 +15,7 @@
 ## Current status
 
 <!-- now -->
-Last checked on December 29, 2026.
+Last checked on December 31, 2026.
 
 <table>
 <tr><th align="left">Status</th><th align="left">Places</th></tr>
@@ -24,16 +24,16 @@ Last checked on December 29, 2026.
 <td><a href="data/countries/CN.json">China</a>, <a href="data/countries/EG.json">Egypt</a>, <a href="data/countries/IQ.json">Iraq</a>, <a href="data/countries/KP.json">North&nbsp;Korea</a>, <a href="data/countries/OM.json">Oman</a>, <a href="data/countries/PS.json">Palestine</a>, <a href="data/countries/QA.json">Qatar</a>, <a href="data/countries/TR.json">Turkey</a></td>
 </tr>
 <tr>
-<td nowrap><img src="assets/sued.svg" width="16" alt="">&nbsp;&nbsp;<b>Suing Roblox</b> (13)</td>
-<td><a href="data/countries/US.json">United&nbsp;States</a>, <a href="data/states/US-AR.json">Arkansas</a>, <a href="data/states/US-FL.json">Florida</a>, <a href="data/states/US-IN.json">Indiana</a>, <a href="data/states/US-IA.json">Iowa</a>, <a href="data/states/US-KY.json">Kentucky</a>, <a href="data/states/US-LA.json">Louisiana</a>, <a href="data/states/US-NE.json">Nebraska</a>, <a href="data/states/US-NH.json">New&nbsp;Hampshire</a>, <a href="data/states/US-OK.json">Oklahoma</a>, <a href="data/states/US-PA.json">Pennsylvania</a>, <a href="data/states/US-TN.json">Tennessee</a>, <a href="data/states/US-UT.json">Utah</a></td>
+<td nowrap><img src="assets/sued.svg" width="16" alt="">&nbsp;&nbsp;<b>Suing Roblox</b> (12)</td>
+<td><a href="data/countries/US.json">United&nbsp;States</a>, <a href="data/states/US-AR.json">Arkansas</a>, <a href="data/states/US-FL.json">Florida</a>, <a href="data/states/US-IN.json">Indiana</a>, <a href="data/states/US-KY.json">Kentucky</a>, <a href="data/states/US-LA.json">Louisiana</a>, <a href="data/states/US-NE.json">Nebraska</a>, <a href="data/states/US-NH.json">New&nbsp;Hampshire</a>, <a href="data/states/US-OK.json">Oklahoma</a>, <a href="data/states/US-PA.json">Pennsylvania</a>, <a href="data/states/US-TN.json">Tennessee</a>, <a href="data/states/US-UT.json">Utah</a></td>
 </tr>
 <tr>
 <td nowrap><img src="assets/limited.svg" width="16" alt="">&nbsp;&nbsp;<b>Restricted</b> (13)</td>
 <td><a href="data/countries/DZ.json">Algeria</a>, <a href="data/countries/BH.json">Bahrain</a>, <a href="data/countries/BR.json">Brazil</a>, <a href="data/countries/ID.json">Indonesia</a>, <a href="data/countries/JO.json">Jordan</a>, <a href="data/countries/KW.json">Kuwait</a>, <a href="data/countries/LB.json">Lebanon</a>, <a href="data/countries/RU.json">Russia</a>, <a href="data/countries/SA.json">Saudi&nbsp;Arabia</a>, <a href="data/countries/SY.json">Syria</a>, <a href="data/countries/AE.json">United&nbsp;Arab&nbsp;Emirates</a>, <a href="data/countries/VN.json">Vietnam</a>, <a href="data/countries/YE.json">Yemen</a></td>
 </tr>
 <tr>
-<td nowrap><img src="assets/settled.svg" width="16" alt="">&nbsp;&nbsp;<b>Settled or lifted</b> (9)</td>
-<td><a href="data/countries/AU.json">Australia</a>, <a href="data/states/US-AL.json">Alabama</a>, <a href="data/states/US-KS.json">Kansas</a>, <a href="data/states/US-MS.json">Mississippi</a>, <a href="data/states/US-MT.json">Montana</a>, <a href="data/states/US-NV.json">Nevada</a>, <a href="data/states/US-SD.json">South&nbsp;Dakota</a>, <a href="data/states/US-TX.json">Texas</a>, <a href="data/states/US-WV.json">West&nbsp;Virginia</a></td>
+<td nowrap><img src="assets/settled.svg" width="16" alt="">&nbsp;&nbsp;<b>Settled or lifted</b> (10)</td>
+<td><a href="data/countries/AU.json">Australia</a>, <a href="data/states/US-AL.json">Alabama</a>, <a href="data/states/US-IA.json">Iowa</a>, <a href="data/states/US-KS.json">Kansas</a>, <a href="data/states/US-MS.json">Mississippi</a>, <a href="data/states/US-MT.json">Montana</a>, <a href="data/states/US-NV.json">Nevada</a>, <a href="data/states/US-SD.json">South&nbsp;Dakota</a>, <a href="data/states/US-TX.json">Texas</a>, <a href="data/states/US-WV.json">West&nbsp;Virginia</a></td>
 </tr>
 <tr>
 <td nowrap><img src="assets/review.svg" width="16" alt="">&nbsp;&nbsp;<b>Under review</b> (6)</td>

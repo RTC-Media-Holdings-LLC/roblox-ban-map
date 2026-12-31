@@ -2,17 +2,31 @@
 	"code": "US-IA",
 	"map": "US-19",
 	"name": "Iowa",
-	"status": "sued",
-	"tag": "Lawsuit",
-	"date": "Dec 2025",
-	"lead": "Iowa is suing Roblox.",
-	"text": "The Attorney General is alleging that Roblox failed to protect children from sexual exploitation and hid the dangers from parents.",
-	"end": "In May 2026, a judge ruled that the state’s consumer fraud claims can move forward. Some claims about moderation and addictive gameplay were dismissed.",
+	"status": "settled",
+	"tag": "$20M settlement",
+	"date": "Dec 2026",
+	"lead": "Roblox has agreed to pay $20 million to settle Iowa’s lawsuit.",
+	"text": "The state alleged that Roblox failed to protect children from sexual exploitation. Roblox denies any liability. $10 million is for consumers, with the state deciding who is eligible, and $5 million for a task force on crimes against children.",
+	"points": {
+		"title": "For five years, the settlement requires:",
+		"items": [
+			"Age checks to use chat",
+			"Limits on chat between adults and users under 16, unless they are Trusted Friends",
+			"Parental approval for users under 16 to send or receive Robux",
+			"Mobile push notifications off by default for users under 16, starting in 2027",
+			"No behaviorally targeted ads for users under 16"
+		]
+	},
+	"end": "The agreement takes effect once a court enters the judgment.",
 	"sources": [
 		{
 			"name": "Iowa Attorney General",
-			"url": "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-sues-roblox-for-endangering-iowa-children"
+			"url": "https://www.iowaattorneygeneral.gov/media/cms/20261230__Roblox_IA__FINAL_Term_She_734CA0D0C6D42.pdf"
+		},
+		{
+			"name": "KCRG",
+			"url": "https://www.kcrg.com/2026/12/30/iowa-reaches-20-million-settlement-with-roblox/"
 		}
 	],
-	"checked": "2026-12-29"
+	"checked": "2026-12-31"
 }
