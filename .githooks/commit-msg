@@ -1,0 +1,15 @@
+#!/bin/sh
+# Refuses AI attribution and titles without a type, see https://github.com/RTC-Media-Holdings-LLC/.github/blob/main/CONTRIBUTING.md
+# What git adds as comments, and the diff below the scissors line of `git commit -v`, is not part of the message.
+text=$(sed '/^# -* >8 -*$/,$d' "$1" | grep -v '^#')
+if printf '%s' "$text" | grep -Eiq 'co-authored-by:.*(claude|anthropic|openai|chatgpt|codex|copilot|cursor|devin|gemini|t3 ?code)|generated (with|by) \[?(claude|codex|copilot|cursor|devin|gemini|an? (ai|agent))|claude-session:|noreply@anthropic\.com'; then
+	echo 'commit-msg: take out the AI attribution (Co-Authored-By, "Generated with" or a session link)' >&2
+	exit 1
+fi
+title=$(printf '%s\n' "$text" | sed '/./,$!d' | head -n1)
+case "$title" in ''|Merge*|Revert*|fixup!*|squash!*|amend!*) exit 0 ;; esac
+if ! printf '%s' "$title" | grep -Eq '^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)(\([a-z0-9._/-]+\))?!?: .+'; then
+	echo "commit-msg: start the title with a type, such as 'feat(maps): ...' or 'fix: ...'" >&2
+	echo '  types: feat fix docs style refactor perf test build ci chore revert' >&2
+	exit 1
+fi

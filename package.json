@@ -7,6 +7,7 @@
 		"node": ">=24"
 	},
 	"scripts": {
+		"prepare": "node -e \"process.env.CI || require('child_process').spawnSync('git', ['config', 'core.hooksPath', '.githooks'])\"",
 		"check": "node src/check.ts",
 		"network": "node src/network.ts",
 		"save": "node src/publish.ts",
