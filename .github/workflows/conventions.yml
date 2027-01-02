@@ -1,0 +1,15 @@
+# Commit titles, and no AI attribution. The check itself is in the .github repository of RTC.
+name: Conventions
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  conventions:
+    uses: RTC-Media-Holdings-LLC/.github/.github/workflows/conventions.yml@main
